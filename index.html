@@ -1,19 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Chains of Fate</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chains of Fate – Book 1</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
 </head>
 <body>
-  <div id="app">
-    <p style="padding:2rem;font-family:Georgia,serif;color:#6b645c">
-      Opening Chains of Fate&hellip; Keep index.html, app.js, story.js, and styles.css in this folder.
-    </p>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="book-title">Chains of Fate</h1>
+      <p class="book-subtitle">Book 1</p>
+      <button id="theme-toggle" class="theme-btn" aria-label="Toggle light/dark mode">
+        <span class="theme-icon">☽</span>
+      </button>
+      <button id="sidebar-toggle" class="sidebar-btn" aria-label="Toggle chapter list">☰</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <h2>Chapters</h2>
+        <button id="sidebar-close" class="close-btn" aria-label="Close">×</button>
+      </div>
+      <nav id="chapter-list" class="chapter-list" aria-label="Chapter navigation"></nav>
+    </aside>
+
+    <main class="reader" id="reader">
+      <div id="content" class="content">
+        <div class="loading">Loading…</div>
+      </div>
+      <nav class="chapter-nav" id="chapter-nav" aria-label="Previous and next chapter">
+        <button id="prev-btn" class="nav-btn" disabled>← Previous</button>
+        <span id="chapter-indicator" class="chapter-indicator"></span>
+        <button id="next-btn" class="nav-btn" disabled>Next →</button>
+      </nav>
+    </main>
   </div>
-  <script>window.LAUNCH = true;</script>
-  <script src="story.js"></script>
+
+  <script src="chapters-data.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

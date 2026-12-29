@@ -1,5 +1,5 @@
 // Chains of Fate Reader — supports Book 1 and Book 2
-// Works both when opened as a local file and when hosted
+// Local file:// uses embedded data; hosted (GitHub Pages) loads files over the network.
 
 const state = {
   books: [],
@@ -7,21 +7,40 @@ const state = {
   chapters: [],
   current: 0,
   theme: localStorage.getItem("theme") || "dark",
-  contentMap: {}
+  contentMap: {},
+  useEmbedded: false
 };
 
 async function init() {
   applyTheme(state.theme);
 
-  // Prefer embedded data (works on file://)
-  if (window.CHAPTERS_DATA && window.CHAPTERS_DATA.books) {
+  const isFile = location.protocol === "file:";
+
+  // Use embedded data only for local file opening
+  if (isFile && window.CHAPTERS_DATA && window.CHAPTERS_DATA.books) {
     state.books = window.CHAPTERS_DATA.books;
     state.contentMap = window.CHAPTERS_DATA.content || {};
+    state.useEmbedded = true;
   } else {
-    document.getElementById("content").innerHTML =
-      `<p class="loading">Could not load book data.<br><br>
-       Make sure <code>chapters-data.js</code> is in the same folder.</p>`;
-    return;
+    // Hosted (or no embedded data): load via fetch
+    try {
+      const res = await fetch("books.json");
+      if (!res.ok) throw new Error("Could not load books.json");
+      state.books = await res.json();
+
+      // Attach chapter lists
+      for (const book of state.books) {
+        const chRes = await fetch(book.file);
+        if (!chRes.ok) throw new Error("Could not load " + book.file);
+        book.chapters = await chRes.json();
+      }
+    } catch (err) {
+      document.getElementById("content").innerHTML =
+        `<p class="loading">Could not load book data.<br><br>${err.message}<br><br>
+         Make sure all files were uploaded to GitHub and Pages is serving the correct folder.</p>`;
+      console.error(err);
+      return;
+    }
   }
 
   // Populate book selector
@@ -36,7 +55,7 @@ async function init() {
   select.value = startBook.id;
 
   bindEvents();
-  switchBook(startBook.id);
+  await switchBook(startBook.id);
 }
 
 function applyTheme(theme) {
@@ -47,7 +66,7 @@ function applyTheme(theme) {
   if (icon) icon.textContent = theme === "dark" ? "☽" : "☀";
 }
 
-function switchBook(bookId) {
+async function switchBook(bookId) {
   const book = state.books.find(b => b.id === bookId);
   if (!book) return;
 
@@ -69,7 +88,7 @@ function switchBook(bookId) {
       if (idx >= 0) start = idx;
     }
   }
-  loadChapter(start);
+  await loadChapter(start);
 }
 
 function renderChapterList() {
@@ -89,12 +108,12 @@ async function loadChapter(index) {
 
   let md = null;
 
-  if (state.contentMap[ch.file]) {
+  if (state.useEmbedded && state.contentMap[ch.file]) {
     md = state.contentMap[ch.file];
   } else {
     try {
       const res = await fetch(ch.file);
-      if (!res.ok) throw new Error(`Failed to load ${ch.file}`);
+      if (!res.ok) throw new Error(`Failed to load ${ch.file} (${res.status})`);
       md = await res.text();
     } catch (err) {
       content.innerHTML = `<p class="loading">Error loading chapter: ${err.message}</p>`;
@@ -102,6 +121,11 @@ async function loadChapter(index) {
       updateNav();
       return;
     }
+  }
+
+  if (typeof marked === "undefined") {
+    content.innerHTML = `<p class="loading">Markdown renderer failed to load. Check your internet connection.</p>`;
+    return;
   }
 
   const html = marked.parse(md);

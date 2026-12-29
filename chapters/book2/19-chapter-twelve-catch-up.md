@@ -1,0 +1,131 @@
+# Chapter Twelve: Catch-up
+
+"I promise! I won't tell anyone, just take what you want and leave!" The woman behind the counter of an electronics store yelled at the man with the broken body suit. He was rummaging through the batteries then the wires. The whole time he had the gun trained on her. His long spikey white hair sat atop his scarred face. His drained red eyes paid her no mind but his aim was dead on. One-handedly he began to assemble a large makeshift battery before plugging it into his suit. He felt the power coursing through the broken suit. He hooked the creation to the side of his suit before looking at the girl again. This time he raised his other hand, shooting a blast of compressed air straight at her. Her scream didn't even last a second as her brain matter painted the wall behind her.
+
+Spectre walked out of the store, looking over the city block he was in. People had evacuated when they heard the gun shots but the population had to still be in the hundreds. He has his rune back, the new ones given to him and the suit at full power again. He could feel the power coursing through his body as the mechanics of the suit were attached internally to his appendix. He held out both his arms, taking a deep breath. He didn't speak, he didn't give his power a cool name or exclamation. In seconds, a mile radius around him, an overwhelming feeling of gravity for every building, every person and every animal besides him into the concrete. Nothing remained in the unceremonious destruction of the city. He just stood in the center, looking around at his work.
+
+There was no evidence of a city block even existing there to begin with. Spectre looked down as he saw the battery of his suit was nearing dead again. He'd need to find a bigger power source to level the entire city by himself. He began walking off. The underground plumbing stayed intact as water began spraying out all around him, the concrete beneath his feet slowly forming a layer of water. Spectre stopped, looking at the ground. In an instant, a large explosion rang out across the battlefield. Spectre remained standing, unfazed by the attack besides a little pain in his feet. He slowly turned around to face the cause.
+
+Ash stood there, hand in the water as he slouched at almost a 90 degree angle. His other hand was on his leg, trying to prevent himself from falling over. Spectre shook his head.
+
+"You are making a big mistake." Spectre warned, but this was less of a caution and more of a taunt. "For years, I was forced to fight based on calculations and ideal moves." Spectre gave a small laugh. "I prefer to be more sadistic." He looked down at his wrist, another battery display warning a low 5% warning. He closed his eyes, thinking for a second. He grabbed his makeshift battery, adjusting the wiring to a fresh set. It shot back up to 40%. Ash knew he didn't have speed or strength on his side, he had to keep his wits.
+
+"I won't… Stop chasing you." Ash coughed out, he had been following Spectre for a week. Each encounter wore him down more but still he could stand. Spectre seemed to have no fatigue, every time his suit got low, he would run off and recharge. Ash would get no respite as he had to chase. He coughed harder. It was hard without his suit but Iris needed it more. Ash knew this was the sadism. Forcing the encounter to go far past Ash's limit, but Spectre didn't know that Ash was also a former Envision experiment. Spectre shrugged.
+
+"What did you say? I'm sorry, I didn't catch that." Spectre asked casually, Ash opened his mouth to repeat himself. Ash quickly pounced backwards as Spectre was right in front of him, only a cloud of dust where he once stood. A cheap trick, a distraction attack. Ash swung back, aiming for Spectre's exposed head but his hand only went straight through the air as if his head didn't exist. Spectre reached forward, about to grab Ash's face. His hand didn't connect as an explosion blasts Ash backwards. Spectre stood still, dusting himself off as Ash flew roughly ten feet back. He couldn't stay up as he tumbled and rolled but it was better than being touched.
+
+Ash coughed hard on the ground, only able to bring himself to his knees as his clothes sucked up the water around them. Spectre didn't approach, looking over his body. He couldn't generate explosions, only combustibles. Each blast knocked more clothing off his body but the covered skin was outlined by the body suit he normally wore under his special suit. His exposed chest, his left arm, and upper right thigh all had signs of intense burns but no ignition. Spectre shrugged.
+
+The gap closed again with a blast behind Spectre, his battery draining quickly from him using compressed air to jettison himself. Ash rolled to his side, narrowly dodging a kick to his side, however, being on his back was not an advantageous position. Spectre lined up to stomp down on Ash but as his foot came down, a small hole opened up under Ash, his body falling through before quickly sealing. Spectre's foot slammed down on the dirt as he quickly looked around.
+
+"Damn! You look bad, sir." A small girl held Ash against her as she looked over his wounds. Ash was exhausted, barely able to move as he looked over the girl. She had long light brown hair in two buns with clean cut bangs stopping right past her eye brows. The left half of her bangs dyed a light pastel green. What caught Ash's eyes the most was a soft pink flower sprouting from her right eye. She had on a pink sweater and navy blue skirt.
+
+"Elli, watch your language." An older boy stood behind her with his hand on her shoulder. He was a typical emo boy with his hair just barely past his jawline and bangs swooped to his right side, it was partially dyed orange. He had both eyes exposed but as he talked and moved, the hair fell to cover his right eye. He quickly fixed it only for it to happen again. He had a beanie on, the color matching the girl's green fringe, as well as a sweater. He wore a blazer over it with navy blue pants. These were either siblings or very close teammates.
+
+"Sorry, Ozzi!" She responded bubbly. Oscar pulled a clump of clay out of his pocket, cupping it in Ash's hand. Ash coughed hard as he tried to stand again. Eleanor pulled him back down. "Nope! You need rest, sir." She sounded like a ditzy nurse but he could see the genuine care in her eyes. "Let Ozzi handle him." Ash coughed again.
+
+"You kids… Don't know what you're up against." Ash tried to warn the two as Oscar stepped forward, he just stared at Spectre.
+
+"Whatever that is, it doesn't deserve living in the same world as my sister." Oscar scoffed at him. Oscar ran straight at Spectre who didn't react. He only waited for him to get close.
+
+"He… can make himself untouchable." Ash told Eleanor before starting a coughing fit. Eleanor just laughed.
+
+"You know how twins are like always on the same page?" Eleanor asked Ash who seemed confused by the non sequitur. "We aren't quite twins, but don't worry about us, okay? Focus on you, sir." Eleanor gave him a smile that could calm any soul.
+
+Spectre just watched as Oscar closed the gap, he had normal human speed. He was pathetic, did he really think he could make a difference? Spectre laughed as Oscar just smirked. Suddenly, Oscar fell into the ground as Spectre felt two feet plant into his back. The force was surprising but he quickly turned himself intangible but not before feeling the pain. Oscar passed through him but as Spectre attempted to grab him, he was gone again. Spectre quickly looked around, there was no trace of him. Spectre had a downside. Oxygen, light, sensations, all couldn't affect him either. He could easily use his ability selectively, but if he used it outside of instances of direct damage, someone could bait him to strain himself out. He didn't know where Oscar would attack from, but he did know two people he could attack. He turned to Eleanor and Ash, but as he did, a bone crushing drop kick to his right side knocked him back. He tumbled across the ground but unlike Ash, he kept the momentum to get back on his feet. Oscar stood where Spectre once stood. Oscar rubbed his thighs as he felt the pain of the attack. He was not immune to his own force.
+
+There must be a secret, how Oscar was seemingly teleporting, the power behind his attack. Spectre coughed up a little blood, spitting it on the ground. He checked his battery. He still had 20%. He needed to end this. Another jet blast took out 5% as he closed the gap between them. He swung at Oscar with his full force, but Oscar stood still. Spectre's fist connected with Oscar's head but he didn't react. Spectre could feel both the contact of his fist and a sharp pain in his own back. He pulled his fist back as Oscar swung at Spectre's chest. Spectre turned his chest intangible as he felt the hit against his thigh. Oscar's fist didn't change course, Spectre could see it against his chest. Then another fist, going for his face but the pain in his back. This pattern repeated as Spectre kept swinging back. His anger blinded him as every time he hit Oscar, he could feel it connect but somewhere on his own body.
+
+To Ash and Eleanor, there was no secret. They could see what Spectre couldn't. Small rifts in space opening up, tiny portals that Oscar was using to both protect and attack. His fist would go in one that appeared against Spectre's body to a different place. This is why Spectre couldn't see them. They were perfect fist sized, he couldn't even notice them beneath his own fists. Spectre finally relented, pulling back. Oscar stood tall.
+
+"He really… knows how to use that… rune." Ash chuckled to himself, a teenage boy going up against Spectre and winning. Eleanor looked confused.
+
+"No, sir! His ability is that clay he gave you." Eleanor smiled, Ash tensed for a second. If it wasn't his then, were the portals hers? Ash understood it now, this is what she meant. These two siblings were completely in sync, they didn't even need to talk. She knew perfectly every attack and defense he'd do and he knew every portal she'd make. He moved so naturally as if he made them right when he needed to but it was her.
+
+"So… how many can you make?" Ash asked, forcing himself up and coughing more.
+
+"Just one pair, sir. But I can spawn as many as I like, it's just when one appears, another disappears." She explained. Ash was even more impressed, their precision was better than any Envision duo he'd ever seen. Ash opened both palms, he tried to hand Eleanor the clay so he could fight again. "No, Sir! You have to hold onto it." Eleanor demanded. Ash shook his head, he didn't know the effect of the clay but something about Eleanor made him obey. He kept one hand on the ground. Eleanor watched in amazement as the water began dissipating.
+
+Spectre was not one to back down from a fight, especially from one against someone who appeared stronger. This one on one was not in his favor. He looked around again, then back at his battery life. 6%. He had wasted so much in that fight. He sighed to himself. Unlike everyone else, Spectre held no reserves for innocent life, and one thing he knew was when against untouchable opponents, attack something they care about. Spectre turned to Eleanor and Ash. It wasn't even a second before he was next to them. Eleanor was distracted by Ash, she was too close to survive his explosions. They did not have the same synergy as Spectre swung down hard at the little girl.
+
+"You think a piece of shit like you gets to live!" A voice behind him shouted, quickly he turned his whole body intangible, his hand going through Eleanor's face as the rift opened beneath her. She fell next to Oscar. A giant hammer slammed down with enough force to partially bury itself in the dirt. Ash stared at the long flowing purple hair of the woman beside him. She held the handle of her hammer before it quickly disappeared into her bracelets. Spectre still stood there, his overwhelming sadistic gaze fixed on Wendy.
+
+"I am quite surprised to see you. I thought you died too. You and Gabriel must be more resilient than I thought." Spectre taunted, Wendy could feel the gravity around them begin to weigh down more. Spectre slowly approached her.
+
+"Fuck you." Wendy spat on him but her spit fell straight down. This was intimidation. Wendy knew the gravity was meant to make her bow but her legs did not buckle. He couldn't level the city again as the only way for him to stand up with his ability was his suit. The battery flashed twice before fading.
+
+"Oh, I didn't expect you to be happy to see me but come on, is that called for." Spectre continued as Wendy just glared. "Is this because I killed Dom?" Wendy's eyes twitched. She scoffed hard before looking at Ash.
+
+"Are you done yet?" Wendy asked, trying not to sound angry. Ash just nodded. Wendy reached down, grabbing his hand before a large metal pole came from her bracelet, the speed throwing them both back but not before all the water Ash dissipated exploded. The energy of the blast knocked them both back hard but Wendy's pole had gotten out of the critical range. A portal opened up behind them as Oscar and Eleanor caught them. Spectre still just stood there.
+
+"How many times are you going to try that?" Spectre laughed. "It hasn't worked once." He was right, and Ash knew it. He looked down, thinking about Iris. He could feel the devastation in the world around him. Spectre couldn't be allowed to leave here, no matter what. Ash was not a hero, nor a good guy. He was the same as Spectre. A trained mercenary who killed and kidnapped for the highest bidder, but he did try to repent and make up for it. He did try to go back and take down Envision. He sighed. He decided in that moment to throw away his happy ending with Iris.
+
+"He's right… but… I have a plan." Ash coughed hard turning to the kids. "I just need to touch him." Oscar and Eleanor looked at each other as Wendy just continued to glare at Spectre.
+
+"He's turning himself untouchable right?" Wendy asked, not breaking eye contact. She didn't wait for an answer as she charged at Spectre. She wasn't stupid, she had been watching the fight from afar. Anything untouchable has a weakness, it can't be touched. Wendy turned her bracelets into dual swords as Spectre smirked. He waited for her to get close as he swung hard. Wendy blocked with her sword, forcing Spectre to turn his fist intangible. Her other sword swung for his eyes, crossing straight through his face.
+
+"Let's help." Oscar said, standing straight up and still. Eleanor nodded. Ash watched as a portal opened beneath Oscar and one directly above. He continued to fall through both as he gained terminal velocity. Eleanor turned to Ash.
+
+"Alrighty, sir! We aren't used to fighting with someone else, especially not two someone elses, so you have to find your own opening." Eleanor reached over, ruffling his hair. "And don't let go of that clay." Ash nodded, forcing himself up.
+
+Wendy swung hard at Spectre's face again. This time, his arm shot up, blocking the blade with a loud clank. Wendy developed a devious grin as her other blade swung from the other side. Spectre's right side armor was cracked, he couldn't use his armor to block that one. He'd just do his normal tactic but suddenly, he felt a shattering familiar pain in his side as his body was blown into the blade. He was barely late turning untouchable as the blade scratched his face before flying through. He tumbled on the ground as Oscar stood up. His legs trembled as he fell to his knees, Wendy barely catching him.
+
+"Damn, kid. Your legs good?" Wendy spoke casually, joy overtaking her body as Spectre pathetically laid on the ground. Oscar nodded, fixing his hair again.
+
+"You never get used to it." He sighed, standing straight up again. Ash was slower, finally catching up to them. Spectre seemed to struggle to stand. Wendy just laughed.
+
+"Without your fancy suit, seems you get tired like the rest of us!" She taunted. Spectre clenched his jaw. She was right, he needed to retreat to recharge it. "Alright, round two!" Wendy charged forward as Spectre forced himself straight up. He would not die here. Wendy planted her foot down hard, twisting behind her and swinging. Eleanor couldn't read Wendy's mind but she could tell from the choreography what to do. A rift appeared beneath Spectre as he fell in. He tried to grab the rim but it didn't matter as he was now upside down, unable to see where Wendy was aiming. He turned his entire lower half intangible as he was halfway in the portal. Oscar was now to his upper half, stomping hard on his hand. Spectre could feel the pain before turning it intangible, but this removed his grip allowing himself to fully fall through.
+
+He was between Wendy and Ash, still upside down as Wendy slammed her swords together, reforming the giant hammer before slamming down. Spectre pushed off the ground hard, barely stumbling out of its range. He was panting, he was exhausted. He could feel his rune burning, it was being over exerted. This was the moment that Ash appeared behind him. Spectre quickly turned around, Ash swinging at his exposed chest. Spectre swung back, the rest of his energy into one more powerful swing at Ash's head as Spectre turned his chest intangible.
+
+A gunshot rang out before the loud whistle of a bullet flying at all of them. Wendy quickly turned to the source of the sound, a sniper scope glinting as she couldn't help but smile. A portal opened up beside Ash's head as Spectre's fist went clean through. Spectre could feel the bullet lodge itself in his foot, he was unable to turn it intangible or else he'd lose his footing. He had been shot many times, this pain would be nothing, but it was that hubris that was his downfall. He felt his rune go quiet, unable to activate it as Ash's hand was still inside his chest. Ash just smiled.
+
+"I just… undid… every carbon bond." Ash coughed out, Spectre could feel his chest slowly losing structure as Ash's hand began to turn to sludge. Spectre could feel his body trembling with anger as he pulled his fist back to strike but instead he just fell down. His body unable to keep itself up as he felt his entire existence slowly fading. Ash fell backwards, into a portal and landing next to Eleanor.
+
+"Dude! You just atomized that guy, sir!" Eleanor couldn't believe her eyes as she watched Spectre melting. She looked back at Ash. "But sir, what about your arm?" Ash just laughed at her question.
+
+"I can't… stop the spread… or it stops for him too." Ash sighed, relaxing into the ground. Oscar looked at Wendy, who stayed staring at Spectre.
+
+"You think I could have one of those blades?" Oscar asked as Wendy didn't even question the teenager. Her hammer turning into her twin blades before handing them over. Oscar walked towards his sister. Wendy approached Spectre.
+
+"It still eats at you huh?" Spectre taunted, coughing on his death bed as he looked at Wendy. Her gaze was the same as if looking down at garbage. There wasn't even an ounce of pity. "It doesn't feel any better does it? You thought killing me would make you happy? You're so pathetic!" Spectre tried to shout but his body wouldn't allow it as pain began over taking him. "Dom's dead and he's never coming back!" Spectre laughed as best he could. Wendy just sighed.
+
+"Neither are you." Wendy sat down, next to his body. "But you're right… this doesn't feel any better." She sighed, looking down as Spectre laughed.
+
+"You pathetic person, when I die, my pain ends." Spectre coughed before laughing again. "You will live the rest of your life alone! Sad! Regretting that day! You could have saved him but you ran!" Spectre's words hit Wendy's ears as she pulled her knees to her chest, burying her face. Spectre just laughed as he saw her shoulders bouncing. Was she seriously crying? Spectre couldn't help but go into a coughing fit from laughing so hard. Wendy pulled back, she was laughing even harder as she wiped a tear.
+
+"Oh my god! You are so fucking pathetic! You fucking loser!" Wendy shouted, Spectre's laugh was cut off, his eyes twitching. "Hey, moron." Wendy looked over, her eyes were sadistic as she just smirked. "I lied!" She laughed hard, finally able to say it. "I love this so much! This feels great! You lying there, slowly dying like a little piece of garbage! You're more sad and pathetic than a little worm cut in half!" Wendy laughed hard, Spectre opened his mouth, trying to shout back but the spread finally took his lungs. This made Wendy laugh harder.
+
+"You can't even speak! Cat got your tongue?" Wendy continued, standing up, pulling out her phone. Spectre could only watch as his final moments were being recorded with Wendy's laugh as a background track. "Come on! Any final words?" His blood boiled, his eyes twitching hard as he forced his body to move. Despite his injuries, he slowly began to stand up, fueled by pure rage. "Oh! Oh! Here he comes!" Wendy stepped closer, putting the camera in his face. Spectre got to his knees before his spine was taken. He fell flat on his face, unable to move as he breathed in the dirt. "Aw, are you sleepy?" Wendy continued.
+
+"You still have that clay?" Oscar asked, stepping towards his sister and Ash. Ash just nodded, holding out his remaining hand. Oscar snatched the clay from his palm, sitting legs crossed next to him as he began molding the clay. Ash watched as Oscar moved the clay into a slightly humanoid shape before beginning to shift on its own.
+
+"I'm… happy… I could do this… before I died." Ash spoke, trying to make his final words mean something. Oscar pointed at one of the swords he dropped as Eleanor nodded, picking one up.
+
+"Elli, cut his arm off." Oscar spoke, not even looking up. Ash froze, his eyes widening as Eleanor pulled her arm back. Ash tried to stop her but he wasn't fast enough as he felt the sharp pain at his elbow. Eleanor just whistled, walking behind him and dragging him away from his deteriorating hand. Ash could only scream in pain as the sudden shock overtook him. Oscar finished his clay sculpture before pulling more clay out, he was packing and adding. His movements were precise and quick. Ash felt his lungs clear up, all the burns inside him healing as his arm slowly grew back. He couldn't believe it as all his pain was gone.
+
+"Is that your rune?" Ash asked, his hand clasping his throat as he was shocked to be able to talk with no pain.
+
+"I use clay to create voodoo dolls, it's a bit more complicated but the longer someone holds it, the less precise I need to shape it. It'll shape itself eventually. Then I can, like, do stuff to it." Oscar didn't feel like fully explaining his ability as Ash looked between the two.
+
+"Can I… ask a favor?" Ash asked as Eleanor and Oscar looked between each other.
+
+"Damn, she's really messed up, sir." Eleanor and Oscar stood in the basement of an abandoned factory, they were in a small room. It was a makeshift hospital room as in a gurney lay Iris. She was hooked up to a special suit, replacing each of her organs which had been disintegrated by a point blank shotgun blast. Ash stood next to her, just stroking her pale face. The only bulb in the room flickering slightly.
+
+"Elli, watch your language." Oscar said, walking up to Iris. He pulled out his clay, setting a clump on her face as it was the only exposed skin. He could see all the X-rays around her, it had seemed that before beginning the chase with Spectre, Ash had performed multiple field surgeries on Iris. "Just, make sure to keep the clay next to her, and don't touch it with bare hands." Oscar turned around, walking for the door. "We are going out for food. Do you want anything?" Oscar offered.
+
+"I haven't eaten real food in years, just… get me anything." Ash didn't care for anything in particular as he continued to focus on Iris.
+
+Multiple days would pass with Oscar and Eleanor visiting Iris and Ash multiple times a day to make sure she was healing nicely. It was very precise work Oscar was needing to perform and couldn't do it all in one sitting. However, one day while walking to the factory, they passed a police station. It had been freshly burnt to the ground as multiple police cars, fire trucks and ambulances lined around it. They both stood there for a moment. To Oscar, this situation seemed handled, he went to walk away. To Eleanor, this was a perfect situation to be a hero. She opened a portal, gripping Oscar's hand and pulling him through.
+
+"Elli! What are you doing? This is a restricted area." Oscar said, slightly angry. Eleanor stood inside the first floor, looking at the charred building. Nobody was inside as the building was not cleared as structurally sound or safe enough to enter. Eleanor turned to her brother.
+
+"But what if someone needs help? Nobody is coming in, it could be time sensitive!" She looked around more, as if looking for evidence of being right. Oscar sighed.
+
+"Fine, but be quick." He relented, he would do anything for his sister, even criminal trespass. Eleanor took a step forward as she heard loud cracking beneath her feet. The floor gave way as she fell hard. Oscar jumped forward, barely catching her hand as she dangled from the first floor to the basement. "Elli! You have to be careful." He felt bad for letting it get this far. "Come on, we are leaving." He tried pulling her up as she continued to look down.
+
+"Wait! Ozzi, let go!" She demanded, struggling as she saw something beneath the rubble. Oscar sighed. Eleanor made a portal beneath her and another slightly above the ground as he released her. She landed on the ground as if falling only a foot. She could see slight movement. A charred barely recognizable body under the rafters. She heard a thump behind her as Oscar joined her in the basement. He rubbed his thighs lightly. Together, they stared at a corpse seemingly clinging to life. Oscar slightly ruffled Eleanor's hair.
+
+"I guess you were right." He said, leaning down to pick up the corpse. "Let's go before we get in trouble.
+
+Back in the basement of the facility, Iris's body was slowly taken out of the suit. Her wounds healed but her mind still had not woken up. The charred corpse replaced her as Oscar put clay over the body. He had his work cut out for him.

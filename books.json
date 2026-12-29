@@ -1,0 +1,14 @@
+[
+  {
+    "id": "book1",
+    "title": "Book 1",
+    "subtitle": "Chains of Fate",
+    "file": "chapters-book1.json"
+  },
+  {
+    "id": "book2",
+    "title": "Book 2",
+    "subtitle": "Chains of Fate",
+    "file": "chapters-book2.json"
+  }
+]

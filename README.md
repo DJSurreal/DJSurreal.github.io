@@ -1,48 +1,42 @@
-# Chains of Fate – Book 1
+# Chains of Fate
 
-Static reader site for the novel. Works when opened locally **and** when hosted on GitHub Pages.
+Static reader for Book 1 and Book 2. Works when opened locally and when hosted on GitHub Pages.
+
+## Features
+
+- Book selector in the header (Book 1 / Book 2)
+- Chapter sidebar
+- Next / Previous navigation
+- Dark theme by default, light mode toggle
+- Works offline (all content embedded in `chapters-data.js`)
 
 ## File structure
 
 ```
-index.html          Main reader page
-style.css           All styles
-app.js              Loads chapters dynamically
-chapters-data.js    Embedded chapter content (makes local file:// work)
-chapters.json       Chapter list (title + filename)
-chapters/           One Markdown file per chapter
-  01-prologue-isaac.md
-  02-chapter-one-chosen.md
-  ...
+index.html
+style.css
+app.js
+chapters-data.js          Embedded content for both books
+books.json
+chapters-book1.json
+chapters-book2.json
+chapters/
+  book1/                  Book 1 Markdown files
+  book2/                  Book 2 Markdown files
+generate-data.py          Regenerates chapters-data.js
 ```
 
 ## Opening locally
 
-You can now double-click `index.html` and it will work.  
-Browsers block `fetch()` on `file://` pages, so the site includes `chapters-data.js` which embeds all chapter text.
+Double-click `index.html`. It uses the embedded data so it works without a server.
 
 ## Hosting on GitHub Pages
 
-1. Create a new public repository on GitHub (or use an existing one).
-2. Upload the entire contents of this folder to the root of the repository (or to a `docs/` folder if you prefer).
-3. Go to **Settings → Pages**.
-4. Under **Source**, choose the branch (usually `main`) and folder (`/` or `/docs`).
-5. Save. Your site will be live at `https://<username>.github.io/<repo>/` within a minute or two.
+Upload the entire folder to a public repository and enable Pages (Settings → Pages → main / root).
 
-No build step is required.
+## Updating chapters
 
-## Adding or updating chapters
-
-1. Edit or create a `.md` file inside the `chapters/` folder.
-2. Update `chapters.json` if you added/removed/renamed a chapter.
-3. Regenerate the embedded data file so local opening still works:
-
-```bash
-python3 generate-data.py
-```
-
-(Or re-run the generator script that created `chapters-data.js`.)
-
-4. Commit and push. The reader will pick up the change automatically.
-
-The JavaScript uses [marked.js](https://marked.js.org/) from a CDN to render the Markdown.
+1. Edit the `.md` files in `chapters/book1/` or `chapters/book2/`.
+2. Update the corresponding `chapters-book1.json` or `chapters-book2.json` if you add/remove chapters.
+3. Run `python3 generate-data.py` to refresh the embedded data.
+4. Commit and push.

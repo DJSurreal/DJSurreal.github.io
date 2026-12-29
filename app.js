@@ -1,7 +1,9 @@
-// Chains of Fate – Book 1 Reader
-// Works both when opened as a local file and when hosted (GitHub Pages, etc.)
+// Chains of Fate Reader — supports Book 1 and Book 2
+// Works both when opened as a local file and when hosted
 
 const state = {
+  books: [],
+  currentBook: null,
   chapters: [],
   current: 0,
   theme: localStorage.getItem("theme") || "dark",
@@ -12,38 +14,29 @@ async function init() {
   applyTheme(state.theme);
 
   // Prefer embedded data (works on file://)
-  if (window.CHAPTERS_DATA && window.CHAPTERS_DATA.chapters) {
-    state.chapters = window.CHAPTERS_DATA.chapters;
+  if (window.CHAPTERS_DATA && window.CHAPTERS_DATA.books) {
+    state.books = window.CHAPTERS_DATA.books;
     state.contentMap = window.CHAPTERS_DATA.content || {};
   } else {
-    // Fallback to fetch (for hosted use without the data file)
-    try {
-      const res = await fetch("chapters.json");
-      if (!res.ok) throw new Error("Failed to load chapters.json");
-      state.chapters = await res.json();
-    } catch (err) {
-      document.getElementById("content").innerHTML =
-        `<p class="loading">Could not load chapters.<br><br>
-         If you opened this file directly from your computer, make sure <code>chapters-data.js</code> is in the same folder.<br>
-         For the best experience, serve the folder with a local server or upload it to GitHub Pages.</p>`;
-      console.error(err);
-      return;
-    }
+    document.getElementById("content").innerHTML =
+      `<p class="loading">Could not load book data.<br><br>
+       Make sure <code>chapters-data.js</code> is in the same folder.</p>`;
+    return;
   }
 
-  renderChapterList();
+  // Populate book selector
+  const select = document.getElementById("book-select");
+  select.innerHTML = state.books
+    .map(b => `<option value="${b.id}">${b.title}</option>`)
+    .join("");
+
+  // Restore last book or default to first
+  const saved = localStorage.getItem("currentBook");
+  const startBook = state.books.find(b => b.id === saved) || state.books[0];
+  select.value = startBook.id;
+
   bindEvents();
-
-  // Load first chapter or hash
-  const hash = window.location.hash.slice(1);
-  let start = 0;
-  if (hash) {
-    const idx = state.chapters.findIndex(c =>
-      c.file.endsWith(hash) || String(c.id) === hash
-    );
-    if (idx >= 0) start = idx;
-  }
-  loadChapter(start);
+  switchBook(startBook.id);
 }
 
 function applyTheme(theme) {
@@ -54,10 +47,35 @@ function applyTheme(theme) {
   if (icon) icon.textContent = theme === "dark" ? "☽" : "☀";
 }
 
+function switchBook(bookId) {
+  const book = state.books.find(b => b.id === bookId);
+  if (!book) return;
+
+  state.currentBook = book;
+  state.chapters = book.chapters || [];
+  localStorage.setItem("currentBook", bookId);
+
+  document.title = `Chains of Fate – ${book.title}`;
+  renderChapterList();
+
+  // Try to restore chapter from hash, otherwise start at 0
+  const hash = window.location.hash.slice(1);
+  let start = 0;
+  if (hash) {
+    const parts = hash.split("-");
+    if (parts.length >= 2 && parts[0] === bookId) {
+      const chId = parseInt(parts[1], 10);
+      const idx = state.chapters.findIndex(c => c.id === chId);
+      if (idx >= 0) start = idx;
+    }
+  }
+  loadChapter(start);
+}
+
 function renderChapterList() {
   const list = document.getElementById("chapter-list");
   list.innerHTML = state.chapters
-    .map((ch, i) => `<a href="#${ch.id}" data-index="${i}">${ch.title}</a>`)
+    .map((ch, i) => `<a href="#${state.currentBook.id}-${ch.id}" data-index="${i}">${ch.title}</a>`)
     .join("");
 }
 
@@ -71,11 +89,9 @@ async function loadChapter(index) {
 
   let md = null;
 
-  // 1. Try embedded content first
   if (state.contentMap[ch.file]) {
     md = state.contentMap[ch.file];
   } else {
-    // 2. Fall back to fetch
     try {
       const res = await fetch(ch.file);
       if (!res.ok) throw new Error(`Failed to load ${ch.file}`);
@@ -94,7 +110,7 @@ async function loadChapter(index) {
   updateNav();
   updateActiveLink();
   window.scrollTo({ top: 0, behavior: "smooth" });
-  history.replaceState(null, "", `#${ch.id}`);
+  history.replaceState(null, "", `#${state.currentBook.id}-${ch.id}`);
 }
 
 function updateNav() {
@@ -116,6 +132,10 @@ function updateActiveLink() {
 function bindEvents() {
   document.getElementById("theme-toggle").addEventListener("click", () => {
     applyTheme(state.theme === "dark" ? "light" : "dark");
+  });
+
+  document.getElementById("book-select").addEventListener("change", (e) => {
+    switchBook(e.target.value);
   });
 
   document.getElementById("sidebar-toggle").addEventListener("click", () => {
@@ -143,9 +163,8 @@ function bindEvents() {
     if (state.current < state.chapters.length - 1) loadChapter(state.current + 1);
   });
 
-  // Keyboard navigation
   document.addEventListener("keydown", (e) => {
-    if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA") return;
+    if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA" || e.target.tagName === "SELECT") return;
     if (e.key === "ArrowLeft" && state.current > 0) loadChapter(state.current - 1);
     if (e.key === "ArrowRight" && state.current < state.chapters.length - 1) loadChapter(state.current + 1);
   });

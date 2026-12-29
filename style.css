@@ -74,10 +74,23 @@ body {
   color: var(--accent);
 }
 
-.book-subtitle {
+.book-select {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-family: var(--sans);
   font-size: 0.95rem;
-  color: var(--text-muted);
-  margin-left: -0.5rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-left: 0.5rem;
+  transition: border-color 0.2s;
+}
+
+.book-select:hover,
+.book-select:focus {
+  border-color: var(--accent);
+  outline: none;
 }
 
 .theme-btn,

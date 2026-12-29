@@ -1,0 +1,147 @@
+[
+  {
+    "id": 1,
+    "title": "Prologue: Reunion",
+    "file": "chapters/book2/01-prologue-reunion.md"
+  },
+  {
+    "id": 2,
+    "title": "Chapter One: Let’s",
+    "file": "chapters/book2/02-chapter-one-let-s.md"
+  },
+  {
+    "id": 3,
+    "title": "Chapter One (B Side): Name",
+    "file": "chapters/book2/03-chapter-one-b-side-name.md"
+  },
+  {
+    "id": 4,
+    "title": "Chapter Two: Go",
+    "file": "chapters/book2/04-chapter-two-go.md"
+  },
+  {
+    "id": 5,
+    "title": "Chapter Two (B Side): Your",
+    "file": "chapters/book2/05-chapter-two-b-side-your.md"
+  },
+  {
+    "id": 6,
+    "title": "Chapter Three: Back",
+    "file": "chapters/book2/06-chapter-three-back.md"
+  },
+  {
+    "id": 7,
+    "title": "Chapter Three (B Side): Me",
+    "file": "chapters/book2/07-chapter-three-b-side-me.md"
+  },
+  {
+    "id": 8,
+    "title": "Chapter Four: To",
+    "file": "chapters/book2/08-chapter-four-to.md"
+  },
+  {
+    "id": 9,
+    "title": "Chapter Four (B Side): Told",
+    "file": "chapters/book2/09-chapter-four-b-side-told.md"
+  },
+  {
+    "id": 10,
+    "title": "Chapter Five: The",
+    "file": "chapters/book2/10-chapter-five-the.md"
+  },
+  {
+    "id": 11,
+    "title": "Chapter Five (B Side): You",
+    "file": "chapters/book2/11-chapter-five-b-side-you.md"
+  },
+  {
+    "id": 12,
+    "title": "Chapter Six (B side): Where",
+    "file": "chapters/book2/12-chapter-six-b-side-where.md"
+  },
+  {
+    "id": 13,
+    "title": "Chapter Six: Bench",
+    "file": "chapters/book2/13-chapter-six-bench.md"
+  },
+  {
+    "id": 14,
+    "title": "Chapter Seven: Derrick",
+    "file": "chapters/book2/14-chapter-seven-derrick.md"
+  },
+  {
+    "id": 15,
+    "title": "Chapter Eight: Fukure",
+    "file": "chapters/book2/15-chapter-eight-fukure.md"
+  },
+  {
+    "id": 16,
+    "title": "Chapter Nine: Time Lost",
+    "file": "chapters/book2/16-chapter-nine-time-lost.md"
+  },
+  {
+    "id": 17,
+    "title": "Chapter Ten: Broken",
+    "file": "chapters/book2/17-chapter-ten-broken.md"
+  },
+  {
+    "id": 18,
+    "title": "Chapter Eleven: Promises",
+    "file": "chapters/book2/18-chapter-eleven-promises.md"
+  },
+  {
+    "id": 19,
+    "title": "Chapter Twelve: Catch-up",
+    "file": "chapters/book2/19-chapter-twelve-catch-up.md"
+  },
+  {
+    "id": 20,
+    "title": "Chapter Twelve B: Gabriel",
+    "file": "chapters/book2/20-chapter-twelve-b-gabriel.md"
+  },
+  {
+    "id": 21,
+    "title": "Chapter Twelve C: Gang",
+    "file": "chapters/book2/21-chapter-twelve-c-gang.md"
+  },
+  {
+    "id": 22,
+    "title": "Chapter Thirteen: Crystals",
+    "file": "chapters/book2/22-chapter-thirteen-crystals.md"
+  },
+  {
+    "id": 23,
+    "title": "Chapter Fourteen: Close Call",
+    "file": "chapters/book2/23-chapter-fourteen-close-call.md"
+  },
+  {
+    "id": 24,
+    "title": "Chapter Fifteen: Choices",
+    "file": "chapters/book2/24-chapter-fifteen-choices.md"
+  },
+  {
+    "id": 25,
+    "title": "Chapter Sixteen: Be Good",
+    "file": "chapters/book2/25-chapter-sixteen-be-good.md"
+  },
+  {
+    "id": 26,
+    "title": "Chapter Seventeen: Be Better",
+    "file": "chapters/book2/26-chapter-seventeen-be-better.md"
+  },
+  {
+    "id": 27,
+    "title": "Chapter Eighteen: Affair",
+    "file": "chapters/book2/27-chapter-eighteen-affair.md"
+  },
+  {
+    "id": 28,
+    "title": "Chapter Nineteen: Loose Ends",
+    "file": "chapters/book2/28-chapter-nineteen-loose-ends.md"
+  },
+  {
+    "id": 29,
+    "title": "Chapter ???: Accepted",
+    "file": "chapters/book2/29-chapter-accepted.md"
+  }
+]

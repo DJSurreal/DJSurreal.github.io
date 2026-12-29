@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "title": "Prologue: Isaac",
+    "file": "chapters/book1/01-prologue-isaac.md"
+  },
+  {
+    "id": 2,
+    "title": "Chapter One: Chosen",
+    "file": "chapters/book1/02-chapter-one-chosen.md"
+  },
+  {
+    "id": 3,
+    "title": "Chapter Two: Gang",
+    "file": "chapters/book1/03-chapter-two-gang.md"
+  },
+  {
+    "id": 4,
+    "title": "Chapter Three: Kerosene",
+    "file": "chapters/book1/04-chapter-three-kerosene.md"
+  },
+  {
+    "id": 5,
+    "title": "Chapter Four: Normalcy",
+    "file": "chapters/book1/05-chapter-four-normalcy.md"
+  },
+  {
+    "id": 6,
+    "title": "Chapter Five: Reunion",
+    "file": "chapters/book1/06-chapter-five-reunion.md"
+  },
+  {
+    "id": 7,
+    "title": "Chapter Six: Blindness",
+    "file": "chapters/book1/07-chapter-six-blindness.md"
+  },
+  {
+    "id": 8,
+    "title": "Chapter Seven: Pride and Prejudice",
+    "file": "chapters/book1/08-chapter-seven-pride-and-prejudice.md"
+  },
+  {
+    "id": 9,
+    "title": "Chapter Eight: Fall",
+    "file": "chapters/book1/09-chapter-eight-fall.md"
+  },
+  {
+    "id": 10,
+    "title": "Chapter Nine: Ignorance",
+    "file": "chapters/book1/10-chapter-nine-ignorance.md"
+  },
+  {
+    "id": 11,
+    "title": "Chapter Ten: Breakthrough",
+    "file": "chapters/book1/11-chapter-ten-breakthrough.md"
+  },
+  {
+    "id": 12,
+    "title": "Chapter Eleven: Carnage",
+    "file": "chapters/book1/12-chapter-eleven-carnage.md"
+  },
+  {
+    "id": 13,
+    "title": "Chapter Twelve: Co-ed",
+    "file": "chapters/book1/13-chapter-twelve-co-ed.md"
+  },
+  {
+    "id": 14,
+    "title": "Chapter Thirteen: Calm",
+    "file": "chapters/book1/14-chapter-thirteen-calm.md"
+  },
+  {
+    "id": 15,
+    "title": "Chapter Fourteen: Remediation",
+    "file": "chapters/book1/15-chapter-fourteen-remediation.md"
+  },
+  {
+    "id": 16,
+    "title": "Chapter Fifteen: Isaac",
+    "file": "chapters/book1/16-chapter-fifteen-isaac.md"
+  },
+  {
+    "id": 17,
+    "title": "Chapter Sixteen: Vision",
+    "file": "chapters/book1/17-chapter-sixteen-vision.md"
+  },
+  {
+    "id": 18,
+    "title": "Chapter Seventeen: Separation",
+    "file": "chapters/book1/18-chapter-seventeen-separation.md"
+  },
+  {
+    "id": 19,
+    "title": "Chapter Eighteen: Unconfirmed",
+    "file": "chapters/book1/19-chapter-eighteen-unconfirmed.md"
+  },
+  {
+    "id": 20,
+    "title": "Chapter Nineteen: Shadows",
+    "file": "chapters/book1/20-chapter-nineteen-shadows.md"
+  },
+  {
+    "id": 21,
+    "title": "Chapter Twenty: Doubts",
+    "file": "chapters/book1/21-chapter-twenty-doubts.md"
+  },
+  {
+    "id": 22,
+    "title": "Chapter Twenty-One: Sewer-Rat",
+    "file": "chapters/book1/22-chapter-twenty-one-sewer-rat.md"
+  },
+  {
+    "id": 23,
+    "title": "Chapter Twenty-Two: Dominique",
+    "file": "chapters/book1/23-chapter-twenty-two-dominique.md"
+  },
+  {
+    "id": 24,
+    "title": "Chapter Twenty-Three: Watches",
+    "file": "chapters/book1/24-chapter-twenty-three-watches.md"
+  },
+  {
+    "id": 25,
+    "title": "Chapter Twenty-Four: Savior",
+    "file": "chapters/book1/25-chapter-twenty-four-savior.md"
+  },
+  {
+    "id": 26,
+    "title": "Chapter Twenty-Five: Chosen",
+    "file": "chapters/book1/26-chapter-twenty-five-chosen.md"
+  }
+]

@@ -171,39 +171,52 @@ async function loadChapter(index) {
 
 function paginate() {
   const content = document.getElementById("content");
-  const elements = Array.from(content.children).filter(el => el.tagName !== "DIV" || !el.classList.contains("loading"));
+  const elements = Array.from(content.children).filter(
+    el => !(el.tagName === "DIV" && el.classList.contains("loading"))
+  );
 
   if (!elements.length) {
     state.pages = [[]];
     return;
   }
 
-  // Available height for one page
-  const available = window.innerHeight - 72 - 110; // header + nav approx
-  const maxHeight = Math.max(280, available);
+  // Real available height: viewport minus header and nav (measured)
+  const header = document.querySelector(".site-header");
+  const nav = document.querySelector(".chapter-nav");
+  const headerH = header ? header.offsetHeight : 72;
+  const navH = nav ? nav.offsetHeight : 90;
+  const available = window.innerHeight - headerH - navH - 24;
+  const maxHeight = Math.max(220, available);
 
   state.pages = [];
   let currentPageEls = [];
   let currentHeight = 0;
 
-  // Measure by temporarily placing elements
+  // Measure by accumulating so margins behave more like the real page
   const measure = document.createElement("div");
-  measure.style.cssText = "position:absolute;visibility:hidden;width:" + content.clientWidth + "px;font-family:inherit;font-size:inherit;line-height:inherit;";
+  measure.style.cssText =
+    "position:absolute;visibility:hidden;left:-9999px;top:0;" +
+    "width:" + Math.max(200, content.clientWidth - 32) + "px;" +
+    "font-family:" + getComputedStyle(content).fontFamily + ";" +
+    "font-size:" + getComputedStyle(content).fontSize + ";" +
+    "line-height:" + getComputedStyle(content).lineHeight + ";";
   document.body.appendChild(measure);
 
   elements.forEach(el => {
     const clone = el.cloneNode(true);
     measure.appendChild(clone);
-    const h = measure.offsetHeight;
-    measure.removeChild(clone);
+    const total = measure.offsetHeight;
 
-    if (currentHeight + h > maxHeight && currentPageEls.length > 0) {
+    if (total > maxHeight && currentPageEls.length > 0) {
       state.pages.push(currentPageEls);
+      measure.innerHTML = "";
+      const fresh = el.cloneNode(true);
+      measure.appendChild(fresh);
       currentPageEls = [el];
-      currentHeight = h;
+      currentHeight = measure.offsetHeight;
     } else {
       currentPageEls.push(el);
-      currentHeight += h;
+      currentHeight = total;
     }
   });
 
@@ -212,7 +225,6 @@ function paginate() {
 
   document.body.removeChild(measure);
 
-  // Wrap into page divs
   content.innerHTML = "";
   state.pages.forEach((els, i) => {
     const page = document.createElement("div");
@@ -309,15 +321,20 @@ function bindEvents() {
     if (e.key === "ArrowRight") goNext();
   });
 
-  // Re-paginate on resize (debounced)
+  // Only re-paginate on real layout changes (orientation / width),
+  // not on the mobile address-bar height flicker.
   let resizeTimer;
+  let lastWidth = window.innerWidth;
   window.addEventListener("resize", () => {
     clearTimeout(resizeTimer);
     resizeTimer = setTimeout(() => {
+      const w = window.innerWidth;
+      if (Math.abs(w - lastWidth) < 40) return; // ignore height-only changes
+      lastWidth = w;
       if (state.chapters.length && state.currentBook) {
         loadChapter(state.current);
       }
-    }, 250);
+    }, 300);
   });
 }
 

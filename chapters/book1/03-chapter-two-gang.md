@@ -2,7 +2,7 @@
 
 Fukure had been resting for a couple days now, getting accustomed to the new life he was forced to choose for himself. He wore a gray sweater with black three-quarter sleeves; he had tight black pants made of a special fabric to keep elasticity despite appearing skin-tight and timberland style work boots. Fukure entered the main common room from the elevator as Shie led a discussion with the other members. Two things caught his eye immediately as he noticed a new face. Ember sat with dark purple hair reaching all the way down her back. It was littered with black streaks as her face was painted black, from lipstick to eyeshadow and eyeliner. Her rings and bracelets were all black with massive bags under her eyes. Her dress was surprisingly black with a belt around the waist and torn fishnet stockings that connected the bottom of her dress to the tops of her shin-high dark platform boots. Her body type was similar to Shie but more fat and less muscle as she was clearly unfit. Fukure looked over at the other major change.
 
-Ela was smiling at him, waving him over next to her. Her hair now up in one ponytail, and her blindfold pulled up to uncover her right eye. She smiled as he walked up, sitting next to her. Everyone was unaware of why Ela changed her style to try to make her hair seem a little more mature. However, as they saw how she scooted closer to Fukure and noticing both had their left eye hidden, her motivation became obvious. Dom smiled at Fukure.
+Ela was smiling at him, waving him over next to her. Her hair now up in one ponytail, and her blindfold pulled up to uncover her right eye. She smiled as he walked up, sitting next to her. Everyone was unaware of why Ela changed her style to try to make her hair seem a little more mature. However, as they saw how she scooted closer to Fukure and noticed both had their left eye hidden, her motivation became obvious. Dom smiled at Fukure.
 
 "I was starting to get worried we forgot to feed you," he said as Fukure forced his smile again.
 
@@ -12,7 +12,7 @@ Ela was smiling at him, waving him over next to her. Her hair now up in one pony
 
 "We can see your confusion," Scarlet said bluntly as Fukure looked back at Shie.
 
-"What do you mean a little off?" Fukure asked, finally speaking up with his question. Shie motioned toward one of the images.
+"What do you mean *a little off*?" Fukure asked, finally speaking up with his question. Shie motioned toward one of the images.
 
 "The operation looked to be run by twenty-four men, however, each one died where they stood, no gun shots, no stab wounds. Each one suffered a neck injury resulting in a broken neck and each one only hit once." Fukure nodded as Shie explained.
 
@@ -32,11 +32,11 @@ Ela was smiling at him, waving him over next to her. Her hair now up in one pony
 
 "No one else matches this skill level." Shie sat in the passenger seat as Fukure buckled up in the back. Shie flipped through the manila, she was gentle with each page, Fukure was a little impressed how the file looked freshly printed in her hands despite her constantly moving the pages.
 
-"How you doing, kid?" Dom looked in the rearview mirror, noticing Fukure staring at the file. "Shie, give him the file, he's a member; he needs to read it." Shie turned her body slightly, reaching back to set the file gently in his lap. Fukure just stared at it for a second. "This ain't our normal rodeo today, we are just investigating, we expect no Chosen presence," Dom explained as Fukure slowly opened the file. He read each word carefully as his mind was assaulted with medical jargon and pictures he couldn't understand, but one thing stood out to him. On each page, a small note written in clean neat handwriting potential Shadow Gang involvement. This piqued his interest but before he could ask, Dom interrupted his thoughts.
+"How you doing, kid?" Dom looked in the rearview mirror, noticing Fukure staring at the file. "Shie, give him the file, he's a member; he needs to read it." Shie turned her body slightly, reaching back to set the file gently in his lap. Fukure just stared at it for a second. "This ain't our normal rodeo today, we are just investigating, we expect no Chosen presence," Dom explained as Fukure slowly opened the file. He read each word carefully as his mind was assaulted with medical jargon and pictures he couldn't understand, but one thing stood out to him. On each page, a small note written in clean neat handwriting *potential Shadow Gang involvement*. This piqued his interest but before he could ask, Dom interrupted his thoughts.
 
 "Come on kid, you're getting the pages wet." Fukure looked down at the corners of the pages, each one having a wet fingerprint soaked into it. Fukure had absentmindedly licked his fingertips to flip the pages easier. He was embarrassed.
 
-"I-I'm sorry… I-I didn't mean to." Fukure stammered as both Dom and Shie looked back at him.
+"I-I\'m sorry... I-I didn't mean to." Fukure stammered as both Dom and Shie looked back at him.
 
 "It's not that serious, kid, I'm just messing with you." Dom smiled at him, trying to comfort him as he turned back around. "But seriously, it's a disgusting habit, try not to do it." Fukure nodded even though all eyes were off him. Fukure looked back at the pages.
 
@@ -46,11 +46,11 @@ Ela was smiling at him, waving him over next to her. Her hair now up in one pony
 
 "It's an underground gang of Chosen, each member is unknown to us and for lack of a better word, they are our rivals. Part of why we react quickly to any evidence of a Chosen's involvement is because they will also be on the move. Dom and Scarlet were sent after you immediately when we got the tip, and normally we aren't far off. If traffic had been a little worse, chances are they would have gotten you first," Shie explained as Dom chimed in.
 
-"We believe there to be a mole somewhere in our chain of command who is feeding them the information, they tend to not get anyone before we know about them, but that's only a working theory based on confirmation bias." Fukure thought for a second.
+"We believe there to be a mole somewhere in our chain of command who is feeding them the information, they tend to not get anyone before we know about them, but that\'s only a working theory based on confirmation bias." Fukure thought for a second.
 
 "Because you wouldn't know if they got someone you didn't know about?" Fukure guessed as Dom smiled.
 
-"Ding ding ding, you're pretty smart, kid." Dom focused on the road again.
+"Ding ding ding, you\'re pretty smart, kid." Dom focused on the road again.
 
 "I know Dom's childish demeanor can make you believe this is an easy job but please exercise caution. The Shadow Gang's members have zero information on them for reasons we can only assume. We currently believe each member is an S-rank tactical genius with a rune to match." Shie reached behind her, taking the file back and storing it in the glove box. "We are here," she stated as Fukure looked out the window. Outside, he saw a massive police presence, each entrance and exit was covered by SWAT members. Dom and Shie exited the car.
 
@@ -78,7 +78,7 @@ Fukure stood in the center and sighed deeply as he tried to keep the attention f
 
 "Cause you're thinking like a cop, bro," Dom stated, changing his pronoun for Fukure. "If it were normal people, they'd send in the cops." Dom was vague but Fukure was able to piece together what he meant. He needed to disregard normal human limitations. He could see into the memories of those around him and manipulate them. He had to assume everyone else on the task force had a so-called rune too, and if they were sent, he needed to assume the culprit did too. This was the added layer to all investigations here on out. Did they have an ability? And if so, what was it?
 
-"So… has anyone touched these bodies?" Fukure asked Dom and Shie.
+"So... has anyone touched these bodies?" Fukure asked Dom and Shie.
 
 "We don't know that much, but we know that the cops sealed off the area after they arrived," Shie answered as Fukure leaned back down, investigating the guns again.
 
@@ -92,7 +92,7 @@ Fukure stood in the center and sighed deeply as he tried to keep the attention f
 
 "And him?" Fukure thought for a second.
 
-"He suffocated; he had his safety on. He was the first victim, he was attacked by someone else and when everyone looked over there, it seemed the other guy attacked. That's why the first couple victims are struck from behind." Shie sighed, relenting and pulling out her wallet. She handed Fukure a crisp twenty dollars. He was confused.
+"He suffocated; he had his safety on. He was the first victim, he was attacked by someone else and when everyone looked over there, it seemed the other guy attacked. That\'s why the first couple victims are struck from behind." Shie sighed, relenting and pulling out her wallet. She handed Fukure a crisp twenty dollars. He was confused.
 
 "We made a bet. If you gave us a good theory, she'd pay up. If you gave us dog ass, I'd fire you." Fukure looked offended for a second, twenty dollars against his career. Dom smirked. "The easier the bet, the lower the winnings, higher the loss." Dom patted his shoulder, this made Fukure feel slightly better as he looked up at Dom.
 
@@ -106,7 +106,7 @@ Fukure stood in the center and sighed deeply as he tried to keep the attention f
 
 "If you do the investigation, you get the front seat," she said, pushing past him to get in the back as Fukure hesitantly got in the passenger seat. Dom looked over at him, waiting for him to put on his seat belt before starting the car. Fukure felt no sense of accomplishment, feeling as if he performed the bare minimum instead. This reward was unearned.
 
-"So, what you saw is a crime scene we haven't seen in a long time. This matches a man who we just call 'The Boss', he is the leader of the Shadow Gang. Any time a massacre happens with just one assailant, we know it's him. He is methodical, he is quick and most importantly," Dom turned to Fukure, no humor was in his eyes as he leaned in slightly. "He will always go for the kill." Dom pulled back slightly as Fukure felt the weight of the words. Dom leaned in his seat, the car not moving but still running. "Any criminal you meet, any Chosen will probably have had an encounter with him. He recruits, he kills and most importantly, he will never show mercy." Dom turned back to look at Shie who looked vacantly out the window. "I only tell you this, so you know the importance. 'The Boss' killed Shie's sister and her in-laws. Her niece is currently missing too; it's presumed she went to track the Boss but never returned. She is missing—" Shie butted in.
+"So, what you saw is a crime scene we haven't seen in a long time. This matches a man who we just call 'The Boss', he is the leader of the Shadow Gang. Any time a massacre happens with just one assailant, we know it's him. He is methodical, he is quick and most importantly," Dom turned to Fukure, no humor was in his eyes as he leaned in slightly. "He will always go for the kill." Dom pulled back slightly as Fukure felt the weight of the words. Dom leaned in his seat, the car not moving but still running. "Any criminal you meet, any Chosen will probably have had an encounter with him. He recruits, he kills and most importantly, he will never show mercy." Dom turned back to look at Shie who looked vacantly out the window. "I only tell you this, so you know the importance. 'The Boss' killed Shie's sister and her in-laws. Her niece is currently missing too; it's presumed she went to track the Boss but never returned. She is missing---" Shie butted in.
 
 "She is dead. Anyone stupid enough to go after him alone, ends up dead," Shie corrected. This was the first time Fukure heard any emotion in Shie's voice and all it had was pain. Dom sighed, looking at Fukure who was obviously shocked at the outburst.
 
@@ -118,9 +118,9 @@ Fukure stood in the center and sighed deeply as he tried to keep the attention f
 
 "You can read memories, you are the true lie detector, the perfect interrogator. I would have been stupid to not pick you," Dom said with a smile as Shie scoffed.
 
-"You're not that bright regardless of your choice," she said snidely, but Fukure could tell it was meant as a quick jab and not an attack on his character, as if she was venting frustration of having her past brought up. Fukure stayed staring out the window. Did someone like that really exist? Someone he should abandon all hope of winning against? Fukure's head began running through scenarios in which he would encounter the Boss. He thought of countless scenerios, but one thing rang true. He couldn't picture himself running away from a world-ending threat.
+"You're not that bright regardless of your choice," she said snidely, but Fukure could tell it was meant as a quick jab and not an attack on his character, as if she was venting frustration of having her past brought up. Fukure stayed staring out the window. Did someone like that really exist? Someone he should abandon all hope of winning against? Fukure's head began running through scenarios in which he would encounter the Boss. He thought of countless scenarios, but one thing rang true. He couldn't picture himself running away from a world-ending threat.
 
-"Wait…" Fukure spoke up as he continued to think of the Boss. "You said that he attacks alone but what about that body? It implies another person," Fukure questioned as Dom looked at Shie who reached for her wallet.
+"Wait..." Fukure spoke up as he continued to think of the Boss. "You said that he attacks alone but what about that body? It implies another person," Fukure questioned as Dom looked at Shie who reached for her wallet.
 
 "Ding ding, kid. You noticed the most important detail." Dom kept his eyes on the road. "Something changed in his time away from the family business." Dom kept his joking attitude this time. "He no longer acts alone. Which leads to a disagreement between Shie and I." Dom looked back at Shie.
 
@@ -142,13 +142,13 @@ Back at the dorms, Fukure sat alone in his bed, staring at the wall. In his hand
 
 "Y-yeah." He forced out, contradicting his head motion. Ela gave a half smile.
 
-"I was just checking on you… I know my first time seeing a dead body, I had nightmares for weeks," she joked slightly, her hands grew damp as she smoothed his messy hair. "You looked like you were having a really bad dream, do you want to talk about it?" She asked, as Fukure thought to himself.
+"I was just checking on you... I know my first time seeing a dead body, I had nightmares for weeks," she joked slightly, her hands grew damp as she smoothed his messy hair. "You looked like you were having a really bad dream, do you want to talk about it?" She asked, as Fukure thought to himself.
 
 "I-I genuinely don't know what happened." Ela gave a half smile. Fukure was being honest; he never had any memory of his dreams, no matter the impact they had on his waking form.
 
 "It's okay, just, you know where my room is if you want to talk." She smiled, hugging him tightly before getting up and leaving the room. She looked over her shoulder, pausing in the doorway as if waiting for a question that never came. "Goodnight, sweet dreams!" She said loudly in her cheery voice as she walked away. Fukure wished he could call her back to talk, as he did have things he wanted to talk about. However, only one thing escaped his lips.
 
-"Yeah… Goodnight," Fukure said faintly as she was outside earshot. He lay back down; he wouldn't sleep for the rest of the night.
+"Yeah... Goodnight," Fukure said faintly as she was outside earshot. He lay back down; he wouldn't sleep for the rest of the night.
 
 Dom and Shie stood downstairs, watching the SWAT team ready their gear as an alarm blared. They stood silently, looking around and watching; both of them knew what was happening without talking as the guns stolen earlier were finally being used. A casino part way out of town on a small island in the lake was being robbed. Dom and Shie knew this to be the Boss as they just waited to be told to get ready to join the assault. Both were shocked, however, when the SWAT leader ran out of his office.
 

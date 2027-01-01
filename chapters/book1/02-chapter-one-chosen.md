@@ -10,7 +10,7 @@ Dom was the epitome of positive masculinity; he was buff, charming, cunning and 
 
 "Yeah, he's just a kid, I don't imagine we both need to go in for the arrest." Dom agreed as they pulled up to the scene of the crime. They looked over the crowd forming around a center point as Dom and Scarlet exited the car. They nodded at each other before Scarlet walked in the opposite direction. Dom approached the crowd, slowly pushing his way to the center as he saw the culprit behind his table. A messy, unkempt boy with orangish brown hair moved cards quickly around the table. Dom could admit that the speed was impressive for a kid his age but not anything unusual. This kid didn't pull any sleight of hand, in fact, it was solely the speed of his movements. Dom sighed as this kid was their type of case. It wasn't the card tricks to tip him off though; it was the strange heterochromatic eyes, the boy's right eye, a deep tragic auburn, but his left was a palish blue.
 
-Dom watched a couple rounds, not impressed by each failure, left more confused as very simple movements couldn't be tracked by the victim. Even if the crowd told him the correct card, he would still confidently pick the obviously wrong choice. Dom had seen enough, he approached the table, pulling out his wallet as he set a hundred-dollar bill on the kid's pile of money.
+Dom watched a couple rounds, not impressed by each failure, left more confused as very simple movements couldn't be tracked by the victim. Even if the crowd told him the correct card, he would still confidently pick the obviously wrong choice. Dom had seen enough, he approached the table, pulling out his wallet as he set a hundred-dollar bill on the kid\'s pile of money.
 
 "One hundred," Dom stated the obvious as the kid smiled at another easy mark. The kid began his movements as Dom focused on everything but the cards, another trick had to be at play. He noticed the money pile but nothing. He watched the kid's hand but nothing, however, all changed as Dom watched an ant walk across the table. In a moment the ant seemed to teleport about a centimeter forward. Dom looked back at the cards, the kid stopping movement and pulling his hands back.
 
@@ -20,13 +20,13 @@ The kid looked at the card Dom picked. He slowly reached for it but in seconds, 
 
 "You got him." Dom congratulated happily. Back inside the car, Scarlet watched the kid intensely as he rested his head against the back window, watching the buildings fly by. She finally opened her mouth asking her next question very hesitantly.
 
-"So… do you have a name?" she asked, what Dom would refer to as, a stupid question. The boy just gave a vague half-smile.
+"So... Do you have a name?" she asked, what Dom would refer to as, a stupid question. The boy just gave a vague half-smile.
 
-"Yeah…" he answered, letting his word trail off. Scarlet held her breath, understanding why her question was stupid as she asked the follow up with bated breath.
+"Yeah..." he answered, letting his words trail off. Scarlet held her breath, understanding why her question was stupid as she asked the follow up with bated breath.
 
 "What is your name?" Dom looked over at Scarlet, raising an eyebrow at her unusual behavior but not bringing it up in front of their captive. She wasn't normally this nervous around the Chosen but for some reason, this time, she seemed unable to contain her fear.
 
-"..." The kid paused, staring out the window and thinking to himself before finally answering. "Fukure," Fukure stated. Scarlet gave a sigh of relief as she looked out the window as well. Dom was still uneasy.
+"\..." The kid paused, staring out the window and thinking to himself before finally answering. "Fukure," Fukure stated. Scarlet gave a sigh of relief as she looked out the window as well. Dom was still uneasy.
 
 Back at the station, Fukure sat in the interrogation room. The blank gray concrete walls sucked all life out of him as his cuffs chafed his wrists. The only decoration in this room beside the door was a large mirror. Obviously, it was just a window to the people hiding behind his reflection. On the other side stood Dom and Shie, a pink-haired, emerald-eyed beauty who never changed from her resting face as she stared at the young man locked to a chair. She had an impressive bust and figure but nowhere near as voluptuous as Scarlet. She wore business-casual clothes, a nice blouse and blazer with slacks, the only one dressed the part.
 
@@ -48,11 +48,11 @@ Back at the station, Fukure sat in the interrogation room. The blank gray concre
 
 "So, your name is Fukure and you know nothing else about yourself?" She pressed.
 
-"No." He reached up, rubbing his forehead as if trying to remedy a headache from thinking too hard. "I uh… don't have any memories before about two years ago." This news caused Scarlet to go wide-eyed.
+"No." He reached up, rubbing his forehead as if trying to remedy a headache from thinking too hard. "I uh... don't have any memories before about two years ago." This news caused Scarlet to go wide-eyed.
 
 "No memories? Like you erased them?" Dom and Shie looked at each other in unison at Scarlet's question, both beginning to listen more intensely.
 
-"Yeah… I have the power to look into the memories of anyone around me, as long as I can see them with my left eye," Fukure explained to the cop. Scarlet bit the inside of her mouth slightly.
+"Yeah... I have the power to look into the memories of anyone around me, as long as I can see them with my left eye," Fukure explained to the *cop*. Scarlet bit the inside of her mouth slightly.
 
 "I see, so what have you been doing for the past two years?" She questioned with a forced smile but was unable to hide the pain behind her eyes. Fukure opened his mouth to answer but was interrupted as Shie burst through the door, forcing an eyepatch over Fukure's left eye.
 
@@ -62,27 +62,27 @@ Back at the station, Fukure sat in the interrogation room. The blank gray concre
 
 "He can see your memories, you must be careful," Shie explained as Dom entered the room behind her. "You have spent too long with him unprotected, do you feel like he used any rune on you?" Shie asked, the victim of interrogation changing again. Scarlet just shook her head no. There was an uneasy feeling in the room as Dom wasted no time speaking up.
 
-"So kid, I have a proposal for you." Dom pulled the chair around, sitting next to the kid facing him. "We operate a special team designed for the search and seizure of Chosen, people like yourself with abilities called runes. If your ability is what you say it is, I want you to be an addition to my team, otherwise, we hand you over to the government," Dom explained as Fukure just looked down longingly at his lap. "Sadly, them's the only two choices here, I know it's a tough pill to swallow, but swallow it you must," Dom added as Fukure looked up at him but avoided eye contact.
+"So kid, I have a proposal for you." Dom pulled the chair around, sitting next to the kid facing him. "We operate a special team designed for the search and seizure of Chosen, people like yourself with abilities called runes. If your rune is what you say it is, I want you to be an addition to my team, otherwise, we hand you over to the government," Dom explained as he waved his hand, breezing through the explanation. Fukure just looked down longingly at his lap. "Sadly, them's the only two choices here, I know it's a tough pill to swallow, but swallow it you must," Dom added as Fukure looked up at him but avoided eye contact.
 
 "I'll join," he said as Dom looked up at Shie.
 
 "I thought that'll take longer," Dom joked, getting up. "Okay kid, get up and take that stupid eyepatch off," Dom commanded as Shie interjected.
 
-"You can't expect him to be free with an ability like that." Shie obviously disapproved. Dom shrugged.
+"You can't expect him to be free with a rune like that." Shie obviously disapproved. Dom shrugged.
 
 "Being a team means trusting each other. I trust the kid," Dom said as Shie felt he gave his trust out too easily, Fukure reached up, rubbing his eyepatch slowly.
 
-"It's fine… I like it," he said, looking at Shie who just walked off. Scarlet looked at Fukure as if there were a million things she wanted to say but at this moment, nothing came out. She just dropped her head before leaving. Dom was now alone with Fukure.
+"It's fine... I like it," he said, looking at Shie who just walked off. Scarlet looked at Fukure as if there were a million things she wanted to say but at this moment, nothing came out. She just dropped her head before leaving. Dom was now alone with Fukure.
 
 "Alrighty, let's meet the rest of the team." Dom smiled, walking out the door and looking over his shoulder to see if Fukure was following him. Together they walked through the hallways, it was a basic police station as Fukure stared at the cops behind cubicles and detectives in front of a whiteboard with various pictures of scenes and people, Dom turned to notice his curious eye.
 
 "Don't worry about them, they don't work with us, we are on the third and fourth floors." Dom smiled, continuing his conversation. "So, you were pretty quick to accept, any reason?" Fukure did another half-smile, shrugging.
 
-"Don't really have a reason to say no, not like anyone is waiting for me," he said somberly as Dom just mouths the word oh. Fukure stayed in silence as they made it to the elevator. Both entering and standing together, Fukure noticed the other two elevators were jam-packed but this one was empty before they arrived. Dom patted his shoulder.
+"Don't really have a reason to say no, not like anyone is waiting for me," he said somberly as Dom just mouths the word *oh*. Fukure stayed in silence as they made it to the elevator. Both entering and standing together, Fukure noticed the other two elevators were jam-packed but this one was empty before they arrived. Dom patted his shoulder.
 
-"This is the only elevator that reaches the third and fourth floors, regular cops aren't allowed to use it." Dom winked, implying the true special nature of his team. It had taken longer than it should, but Fukure finally decided to ask the most important question he should have asked before saying yes.
+"This is the only elevator that reaches the third and fourth floors, regular cops aren't allowed to use it." Dom winked, implying the true special nature of his team. It had taken longer than it should have, but Fukure finally decided to ask the most important question he should have asked before saying yes.
 
-"So… exactly what does your team do?" He looked up at Dom who just thought for a second.
+"So... exactly what does your team do?" He looked up at Dom who just thought for a second.
 
 "Well, we get sent files of people who seemingly have special abilities. We go and check it out, make an assessment, pick them up, and then I get a choice. Hand them over to the government or keep them for the team," Dom explained as Fukure furrowed his brow, getting confused.
 
@@ -106,15 +106,15 @@ At a table in the middle of the common room sat a young blonde-haired girl with 
 
 "No, no, I just like my blindfold, it's sheer." She hooked her finger under her wrapping to show off her dark green eyes. Fukure assumed they both matched in color as she only showed one before covering it again. "What about you? What's with the patch?" she asked, reaching to look under it. Fukure stepped back out of her reach. Dom gently grabbed her hand.
 
-"I-I…" Fukure went to answer the question as Dom butted in.
+"I-I..." Fukure went to answer the question as Dom butted in.
 
 "He has to because of his ability, we're making him," Dom answered Ela as her facial expressions would lead someone to assume she went wide-eyed in curiosity.
 
-"So, what's your rune? Can you…" Ela tapped her lip. "Explode things with your eye?" She asked, eagerly, stepping closer.
+"So, what's your rune? Can you..." Ela tapped her lip. "Explode things with your eye?" She asked, eagerly, stepping closer.
 
 "N-no," he said, looking away, uncomfortable by her closeness.
 
-"What about…" Fukure assumed she was squinting at him. "You can mind control people?" she suggested, stepping closer as Dom placed his hand on her shoulder.
+"What about..." Fukure assumed she was squinting at him. "You can mind control people?" she suggested, stepping closer as Dom placed his hand on her shoulder.
 
 "Maybe wait for him to be comfortable telling you." He gently said, lightly pulling her from Fukure. Fukure sighed; he debated letting them know but something deep down in him wouldn't let him share the truth with these girls. Ela looked slightly upset by his silence before smiling again and taking his hand.
 
@@ -132,7 +132,7 @@ At a table in the middle of the common room sat a young blonde-haired girl with 
 
 "Oh, do you play too? Moon and I have a little tea party every night!" She said eagerly as Fukure just turned to the quiet Moon who had been following them. Moon was slightly blushing, embarrassed as Fukure turned back to Ela.
 
-"You still play with dolls?" He asked, while not trying to sound as cold as he did. It was a genuine question as he placed this girl around the age of sixteen or a petite eighteen. Either way, she was too old for dolls. Ela immediately lost her bubble, turning and looking away. The look on her face was replaced with a red glow. Fukure immediately felt a pit in his stomach. His eyes widened as he tried to correct himself. "I-I'm sorry, I didn't mean it like that, I mean, it's cool you still play with them. I used to play with a lot of things as a kid I wish I could still play with, without looking uncool, so it's cool you don't care about how it looks." Fukure tried to explain as Ela looked sadder.
+"You still play with dolls?" He asked, while not trying to sound as cold as he did. It was a genuine question as he placed this girl around the age of sixteen or a petite eighteen. Either way, she was too old for dolls. Ela immediately lost her bubble, turning and looking away. The look on her face was replaced with a red glow. Fukure immediately felt a pit in his stomach. His eyes widened as he tried to correct himself. "I-I\'m sorry, I didn't mean it like that, I mean, it's cool you still play with them. I used to play with a lot of things as a kid I wish I could still play with, without looking uncool, so it's cool you don't care about how it looks." Fukure tried to explain as Ela looked sadder.
 
 "Un-uncool?" She questioned, Fukure could feel the tears behind her blindfold. He sighed hard, trying to clear his mind.
 

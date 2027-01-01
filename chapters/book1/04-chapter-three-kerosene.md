@@ -4,7 +4,7 @@ The room was dark, dank, and cold. Dom sat alone, tied to a chair and unable to 
 
 The light from the door shone on a man who was wearing a large beige coat, the inside lined with a flame-retardant material. He wore an old gas mask with the right lens cracked. A large tank sat on his back, his posture allowing Dom to estimate its weight. His large boots echoed on the concrete as he approached Dom, his loud breathing the only noise he made. Dom wasn't scared at all, despite everything. It wasn't the first time he had been kidnapped by a psychopath.
 
-"So, are you going to tell me what you want?" Dom asked, sighing. "Like, obviously, you have a reason for kidnapping me," Dom taunted, shrugging. "Or maybe I'm just so cute, you must have me." The man just looked behind him then back at Dom. He stepped to the side, allowing Dom to see a sprinkler system behind him. Dom was confused before the man pressed a small button on the remote in his hand. The sprinklers started spitting out water that quickly evaporates into a gas. The man lit a match and tossed it, the water vapors, turned gas, quickly combusting.
+"So, are you going to tell me what you want?" Dom asked, sighing. "Like, obviously, you have a reason for kidnapping me," Dom taunted, shrugging. "Or maybe I'm just so cute, you must have me." The man just looked behind him then back at Dom. He stepped to the side, allowing Dom to see a sprinkler system behind him. Dom was confused before the man pressed a small button on the remote in his hand. The sprinklers started spitting out water that quickly evaporated into a gas. The man lit a match and tossed it, the water vapors, turned gas, quickly combusting.
 
 "Cool?" Dom was unimpressed by the display. Rather, now he was even more confused, not knowing his game.
 
@@ -14,9 +14,9 @@ The light from the door shone on a man who was wearing a large beige coat, the i
 
 "You are pilot flame." He reached over, grabbing Dom's jaw and forcing a device in his mouth. He assembled it quickly, and once he was done, he just turned around, walking away.
 
-"Wha—" As Dom opened his mouth to speak, he felt the mechanism in his mouth go off, it sparked like a lighter, igniting a flame in his mouth. It seemed to be triggered just by moving his jaw. The flame went out as quickly as it ignited, but it was enough for Dom to realize something. If he tried to alert anyone to the gas, he'd ignite it.
+"Wha---" As Dom opened his mouth to speak, he felt the mechanism in his mouth go off, it sparked like a lighter, igniting a flame in his mouth. It seemed to be triggered just by moving his jaw. The flame went out as quickly as it ignited, but it was enough for Dom to realize something. If he tried to alert anyone to the gas, he'd ignite it.
 
-Fukure and Shie patiently stood in line at the bank, Fukure yawning from his lack of sleep over the recent nights. Every time he tried, he woke up in the same state. This wasn't anything new. When he lived on the streets he experienced this every night, but during that time, he got to sleep and nap whenever he wanted. Now, every sleepless night meant another day he had to drag himself through. The bank's decor was basic and boring, providing no stimulation. Slowly, the line continued. Shie looked down at Fukure who seemed bored out of his mind.
+Fukure and Shie patiently stood in line at the bank, Fukure yawning from his lack of sleep over the recent nights. Every time he tried, he woke up in the same state. This wasn't anything new. When he lived on the streets he experienced this every night, but during that time, he got to sleep and nap whenever he wanted. Now, every sleepless night meant another day he had to drag himself through. The bank\'s decor was basic and boring, providing no stimulation. Slowly, the line continued. Shie looked down at Fukure who seemed bored out of his mind.
 
 "Scarlet went through the trouble of securing you a Social Security number and ID." She pulled two small cards out of her purse, handing him the two cards as he finally had stimuli to read. Looking over the information, nothing looked strange to him. "Apparently, no record of you exists in the systems, so we had to add you in. Luckily, Dom had the connections to get it streamlined," Shie explained to Fukure who still didn't respond, too tired to process any response. As they approached the teller, Shie stood behind Fukure.
 
@@ -26,7 +26,7 @@ Time seemed to skip for Fukure as he continued drifting off even while standing,
 
 "Bye," she said, feeling disrespected by his lack of talking. Fukure didn't reply, trudging his way to the entrance where Ela stood waiting for him, with multiple bags already in tow. She waved furiously at Fukure as if trying to get him to run. Fukure continued his tired trudging as he made it to Ela. She ran the rest of the distance, giving him a big hug before rummaging through her bags.
 
-"Hold on, hold on, I got you something!" She shouted as he winced at the noise. She pulled out a large can with a picture of a small white fox girl on it. He inspected the can as she forced it into his hands. "It's an energy drink!" She proudly said. "I saw this little fox girl selling them at a kiosk, she had such a unique energy to her and wouldn't stop saying this had the goddess's blessing." Ela looked happily at him. "If her energy is caused by this drink, then it has to work."
+"Hold on, hold on, I got you something!" She shouted as he winced at the noise. She pulled out a large can with a picture of a small white fox girl on it. He inspected the can as she forced it into his hands. "It's an energy drink!" She proudly said. "I saw this little fox girl selling them at a kiosk, she had such a unique energy to her and wouldn't stop saying this had the *goddess's blessing*." Ela looked happily at him. "If her energy is caused by this drink, then it has to work."
 
 "Thank you," Fukure said, his smile radiating into Ela's heart as he cracked it open. He took one sip as he was assaulted by the absolute pure sugar-and-caffeine carbonated beverage that he could only assume was from the goddess's blessing. The drink left his heart rate higher than his nightmares but as someone had never had sugar or caffeine, it actually worked. Fukure had a newfound energy as he patted Ela's head. She smiled, cooing into his touch.
 
@@ -46,7 +46,7 @@ Next, they made it to the final destination, a jewelry store. Ela looked at all 
 
 Fukure walked to the register, his eyes widening when he saw the price, but looking over at her, he swiped his card. The remaining balance on his card was subtracted from the total, however, some of the amount owed remained. The lady held out her hand as he was forced to hand over his forty dollars as well, only getting five and some change back. He walked back to Ela, whose face glowed brightly. This was the first major gift she had ever received from a boy. To her, this was a symbol of their budding relationship. Together, they left the store. In the food court, Ela and Fukure finally synced up with Moon and Scarlet who just smiled at the changed Fukure and after their lunch, they finally returned home.
 
-Ember paced back and forth in the middle of the common room as Shie looked over a whiteboard. In the center was a picture of the street where a CCTV camera picked up a kid using a strange ability and one other photo, a picture of Dom. Fukure and the crew entered the room, the girls setting down their bags and giggling as Fukure was the first to notice the two.
+Ember paced back and forth in the middle of the common room as Shie looked over a whiteboard. In the center was a picture of the street where a CCTV camera picked up a kid using a strange rune and one other photo, a picture of Dom. Fukure and the crew entered the room, the girls setting down their bags and giggling as Fukure was the first to notice the two.
 
 "What's going on?" Fukure asked as Ember turned to him; her eyes filling with tears.
 
@@ -74,7 +74,7 @@ Fukure and Ember walked down the street together, both in silence as they contin
 
 "You don't know?" Fukure asked as they both stopped moving. Ember's eyes teared up again.
 
-"I… I…" She tried answering before hanging her head. She realized it would be easier to start from the beginning. Ember took a deep breath and began to explain.
+"I... I..." She tried answering before hanging her head. She realized it would be easier to start from the beginning. Ember took a deep breath and began to explain.
 
 It was a dive bar she frequented, looking for anyone who might have any kind of drug. She sat on a bar stool waiting for the perfect guy to walk in and give her the fix she craved. Next to her, a light sigh could be heard. She looked over at the guy, his hair a mess and his baby blue eyes looking down dejectedly. Ember couldn't help herself.
 
@@ -94,7 +94,7 @@ It was a dive bar she frequented, looking for anyone who might have any kind of 
 
 "This is going nowhere." Dom got up and left. Ember didn't know why, but she felt bad for him. That was when her normal dealer walked in, taking her arm and walking her back to his place. Ember would spend the night there, not forgetting the beautiful man she met earlier. She had hoped that when she returned the next day, he would be there again.
 
-"I failed." Dom was back at the bar, opening up to Ember despite not even knowing her name. "I just… wasn't enough, I guess." Ember sat silently, soaking in what he said; she understood that feeling.
+"I failed." Dom was back at the bar, opening up to Ember despite not even knowing her name. "I just... wasn't enough, I guess." Ember sat silently, soaking in what he said; she understood that feeling.
 
 "Must suck," she said, looking away from him, unable to even remotely express her emotions due to years of drug abuse and suppression. "Nothing you can do though, so why not have fun, instead?" Even though she had paid a lot for them, she openly offered Dom some of her drugs, feeling a sort of kindred spirit with him. Dom was shocked and quickly grabbed her wrist.
 
@@ -104,7 +104,9 @@ It was a dive bar she frequented, looking for anyone who might have any kind of 
 
 "The symbol." Dom stared deeply into the symbol, as if taken aback by its appearance.
 
-"It's just a serotonin tattoo…" Ember sighed. "I know it's stupid, it's just something my ex made me get." Dom was silent, the symbol was of serotonin, but it had an extra HO molecule where dopamine would normally have one. Plus, The dopamine-like symbol didn't look inked onto her skin; it looked burned in. Dom didn't say another thing about it before releasing her hand.
+"It's just a serotonin tattoo..." Ember sighed. "I know it's stupid, it's just something my ex made me get." Dom was silent, the symbol was of serotonin, but it had an extra HO molecule where dopamine would normally have one. Plus, the dopamine-like symbol didn't look inked onto her skin; it looked burned in. Dom recognized this type of burn.
+
+A symbol not deep into the skin but charred black on the surface. A rune presented itself somewhere on the Chosen's body whenever an ability manifested. These symbols are usually tied deeply to the person's desire or to the ability itself. Whenever a Chosen activates their ability, it would have a slight physical drawback or burning sensation that starts off as unnoticeable. However, with prolonged use, the effects can be felt and even turn physical, damaging the surrounding area.
 
 "I'm a big chemistry nerd, I guess, kinda cool." Dom lied through his teeth as Ember looked at the symbol again, not noticing the difference.
 
@@ -118,11 +120,11 @@ At the bar that night, Dom sat in his normal seat and like clockwork, Ember was 
 
 "No biggie," Ember responded, downing her shot of vodka.
 
-"So, they are allowing exam retakes tomorrow and I was wondering…" Dom trailed off for a second, kinda embarrassed. "When I held your hand yesterday, I started feeling tingly, and I don't know, but I felt stronger. It kept reminding me of you and I felt like I could do anything so… Do you think I could… touch you again?" Dom was trying his best not to crack, grabbing both her hands in his and holding them for a second. She felt bad for him, letting her rope wrap his arm again. Dom smiled, knowing she had taken the bait. He continued the conversation normally.
+"So, they are allowing exam retakes tomorrow and I was wondering..." Dom trailed off for a second, kinda embarrassed. "When I held your hand yesterday, I started feeling tingly, and I don't know, but I felt stronger. It kept reminding me of you and I felt like I could do anything so... Do you think I could... touch you again?" Dom was trying his best not to crack, grabbing both her hands in his and holding them for a second. She felt bad for him, letting her rope wrap his arm again. Dom smiled, knowing she had taken the bait. He continued the conversation normally.
 
 At the task force HQ, Dom, Shie and Scarlet circled around the meeting table, they could feel the invisible rope, confirming that Dom was right in tricking Ember into reform the ropes, each one looking at each other. This wasn't the first Chosen they encountered, but the first one they stumbled upon accidentally.
 
-Dom stood in front of a panel of politicians and other government officials. Ember was handcuffed in the waiting room; she felt betrayed by Dom but could faintly hear inside the room as Dom argued with the collective. Dom came out, inviting Ember into the room, she could barely stand as he kept her upright. She was arrested during one of her many benders, still crashing from a major high. Dom nudged her constantly until she was awake enough to use her ability on the judge.
+Dom stood in front of a panel of politicians and other government officials. Ember was handcuffed in the waiting room; she felt betrayed by Dom but could faintly hear inside the room as Dom argued with the collective. Dom came out, inviting Ember into the room, she could barely stand as he kept her upright. She was arrested during one of her many benders, still crashing from a major high. Dom nudged her constantly until she was awake enough to use her rune on the judge.
 
 "It's an invisible rope that causes discomfort but doesn't harm. There is a knot that you can untie to release the ability; however, she could easily bind the victim to not be able to untie it." The judge seemed convinced by Dom's explanation and easily found the knot and freed himself, however, the rune was only half of it.
 
@@ -156,7 +158,7 @@ Fukure and Ember finally arrived at the spot. Fukure had soaked in the story Emb
 
 "What are we going to do?" Ember leaned into his ear. "Why can't this one be used?" She asked, as if he would know.
 
-"Someone is blocking access." That's all Fukure could piece together as he flipped his eyepatch. He glanced around, looking at various people walking through. Fukure bit his lip hard as Ember blocked her face. Fukure immediately recoiled when he noticed her. "I-I-I… I-I'm not going to look at your memory." He defended himself from an accusation Ember never made. A pit in his stomach he couldn't explain as Ember raised an eyebrow, her confusion and worry mixing as she motioned toward a judge walking downstairs.
+"Someone is blocking access." That's all Fukure could piece together as he flipped his eyepatch. He glanced around, looking at various people walking through. Fukure bit his lip hard as Ember blocked her face. Fukure immediately recoiled when he noticed her. "I-I-I... I-I\'m not going to look at your memory." He defended himself from an accusation Ember never made. A pit in his stomach he couldn't explain as Ember raised an eyebrow, her confusion and worry mixing as she motioned toward a judge walking downstairs.
 
 "That's the guy from my hearing, I don't want him seeing me without Dom," she explained as Fukure looked up the stairs at the man. He looked official, wearing a nice and tidy three-piece suit. He was extremely old but carried himself well. Fukure turned back around at the computer, resuming his typing as he successfully logged in and flipped his eyepatch down. "How'd you do that?!" Ember was seriously impressed. Fukure just shrugged.
 
@@ -170,9 +172,9 @@ Fukure and Ember stood back at the scene, recognizing the van, Fukure was able t
 
 Dom's bones were fracturing from the force, but he didn't stop; the pain only made him go harder. Finally, a loud snap was heard as the chair arm shot up, quickly he freed himself. The adrenaline stopped the pain as he continued to untie himself. He ran out of the room, fueled with determination, the Arsonist heard the noise and headed toward the room. The gas wasn't only for Dom to ignite, the Arsonist could also feel the changes in the wind, sensing movements in the gas as Dom ran through it. He knew exactly where he was; he stopped right before turning the corner.
 
-Dom continued to charge, running toward the corner the Arsonist was hiding behind, he quickly ducked and slid under the Arsonist's arm. Dom quickly turned his trajectory, launching his body straight into the Arsonist's chest, pinning him to the wall and knocking the air from his lungs. People thought having an ability made them harder to fight, however, when they rely on an ability, it became the only way they knew how to fight. Dom never relied on his ability to fight, most of the team was unaware of what his ability was, only knowing that it made him capable of going up against impossible odds and yet always coming out on top. The Arsonist could break bonds between certain chemicals to change their composition; he mainly used it to turn water into hydrogen and oxygen before igniting them. Dom already figured this out, and knew that in a close-quarters fight, he'd be too scared of blowing himself up. Dom pulled back only for a second, quickly swinging his fist with all his might into the Arsonist's mask, shattering both it and every bone in his hand. This didn't stop Dom from going again with his left, the mask already broken, doing less damage to his own hand as he pummeled the Arsonist.
+Dom continued to charge, running toward the corner the Arsonist was hiding behind, he quickly ducked and slid under the Arsonist's arm. Dom quickly turned his trajectory, launching his body straight into the Arsonist's chest, pinning him to the wall and knocking the air from his lungs. People thought having a rune made them harder to fight, however, when they rely on an ability, it became the only way they knew how to fight. Dom never relied on his rune to fight, most of the team was unaware of what his rune was, only knowing that it made him capable of going up against impossible odds and yet always coming out on top. The Arsonist could break bonds between certain chemicals to change their composition; he mainly used it to turn water into hydrogen and oxygen before igniting them. Dom already figured this out, and knew that in a close-quarters fight, he'd be too scared of blowing himself up. Dom pulled back only for a second, quickly swinging his fist with all his might into the Arsonist's mask, shattering both it and every bone in his hand. This didn't stop Dom from going again with his left, the mask already broken, doing less damage to his own hand as he pummeled the Arsonist.
 
-The Arsonist's face was covered in scars. Specifically, a minor cut on his upper lip in the right corner and a gash over his left eye. His pale complexion and gray eyes with a hint of red tint stared deep into Dom's soul; they were purely soulless, no thought behind them. They knocked Dom out of his rhythm as finally seeing his face shook Dom to his core. He had never seen someone so empty. Dom backed up as the Arsonist fell to the ground, he was having trouble breathing, more and more gas poured from his broken gas mask as he created it. Dom laughed lightly, before getting a smug grin.
+The Arsonist\'s face was covered in scars. Specifically, a minor cut on his upper lip in the right corner and a gash over his left eye. His pale complexion and gray eyes with a hint of red tint stared deep into Dom's soul; they were purely soulless, no thought behind them. They knocked Dom out of his rhythm as finally seeing his face shook Dom to his core. He had never seen someone so empty. Dom backed up as the Arsonist fell to the ground, he was having trouble breathing, more and more gas poured from his broken gas mask as he created it. Dom laughed lightly, before getting a smug grin.
 
 "Burn in hell." As Dom's mouth opened, the lighter flicked.
 
@@ -192,6 +194,6 @@ Inside a pure white lobby, two familiar-looking girls approached a man in a lab 
 
 "Who cares?! We had the system locked out; no one could get it." She waved off his concern as he began typing.
 
-"Oh yeah?" He taunted, pulling up another camera. "What about this? These two accessed the camera feed and printed out a clear frame of you two!" He was getting louder as the brown hair girl froze, she looked like she had seen a ghost as she shoved the guy to the side, zooming in. "Do you get it now?!" He yelled from the floor as the girl slowly developed a deeply sadistic yet longing grin.
+"Oh yeah?" He taunted, pulling up another camera. "What about this? These two accessed the camera feed and printed out a clear frame of you two!" He was getting louder as the brown haired girl froze, she looked like she had seen a ghost as she shoved the guy to the side, zooming in. "Do you get it now?!" He yelled from the floor as the girl slowly developed a deeply sadistic yet longing grin.
 
-"Oh… I get it."
+"Oh... I get it."

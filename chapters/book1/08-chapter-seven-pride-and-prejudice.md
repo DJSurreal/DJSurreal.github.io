@@ -6,13 +6,13 @@ Dom and Fukure stood outside the city in a remote grassland, this was nothing li
 
 "Stretching," he answered in an unsatisfying one-word reply. Fukure sighed, it was long enough for him to know what Dom meant and begrudgingly started stretching too. "So, you say I can still use my ability," Fukure stated like it was too good to be true.
 
-"Yeah." Dom thought for a second. "I mean… Kinda." Dom gave a half-smile and shrugged. "Really more of a theory." He gave Fukure a full smile.
+"Yeah." Dom thought for a second. "I mean... Kinda." Dom gave a half-smile and shrugged. "Really more of a theory." He gave Fukure a full smile.
 
 "So, I'm a lab rat," Fukure said as Dom chuckled.
 
-"Rather be a lab rat than a sewer rat." Fukure sighed at his pathetic joke. Dom took a deep breath and long exhale as he pushed his hands straight down in front of him as if miming centering himself. "Look, from what I understand, activating a rune is like flexing a muscle. It's so second nature that when you walk you don't think, contract, extend; you just think, walk," Dom explained, approaching Fukure as if demonstrating walking. "So, I have to ask, what if you didn't flex your rune?" Fukure raised an eyebrow.
+"Rather be a lab rat than a sewer rat." Fukure sighed at his pathetic joke. Dom took a deep breath and long exhale as he pushed his hands straight down in front of him as if miming centering himself. "Look, from what I understand, activating a rune is like flexing a muscle. It\'s so second nature that when you walk you don't think, contract, extend; you just think, walk," Dom explained, approaching Fukure as if demonstrating walking. "So, I have to ask, what if you didn't flex your rune?" Fukure raised an eyebrow.
 
-"Like… as if you went to walk but didn't flex your muscles?" Fukure asked, confusion filling his voice as Dom shrugged.
+"Like... as if you went to walk but didn't flex your muscles?" Fukure asked, confusion filling his voice as Dom shrugged.
 
 "Think about activating a rune in three steps. Drawing in the energy around you, compressing it inside and then releasing it through your rune," Dom explained as Fukure shook his head.
 
@@ -64,7 +64,7 @@ Dom and Fukure stood outside the city in a remote grassland, this was nothing li
 
 "I knew the cup would work!" Dom said proudly, fist pumping before tapping his lip. "So, like, take all that water and compress it into ice inside your cup self." Fukure lost a little focus as in this example, feeling the energy drain before pulling it back. He was now aware of the energy inside his soul as he imagined being able to grab it with his hands. He imagined the hands of his very soul gripping the energy and pressing it together as he felt the weight begin growing exponentially. Fukure began losing focus slowly as the world around him faded away, the orb turning into a pit inside him.
 
-"It's… starting to hurt…" Fukure winced, his eyes still closed. "Like a lot… It's a lot of pressure." Dom bit his lip slightly.
+"It's... starting to hurt..." Fukure winced, his eyes still closed. "Like a lot... It's a lot of pressure." Dom bit his lip slightly.
 
 "Yes yes, as expected." Dom had no idea what was going on. "Now, uh, don't let it explode but try releasing it all at once," Dom explained as Fukure thought for a second before massive amounts of blood gushed from under his left eye lid, he fell to the ground, writhing in pain. "What did you do?!" Dom shouted.
 
@@ -72,9 +72,9 @@ Dom and Fukure stood outside the city in a remote grassland, this was nothing li
 
 "Yeah, but why through your bad eye? Are you stupid?" Dom reprimanded.
 
-"You said I had my ability!" Fukure looked up at him from his blurry good eye, still wincing.
+"You said I had my rune!" Fukure looked up at him from his blurry good eye, still wincing.
 
-"Yeah, but like in a cool, 'your ability was something else' kinda way, your rune is burnt out!" Dom sighed, leaning over, pulling out the first aid kit he kept in his pocket, bandaging up the blood and forcing the left eye open. He gave a very tragic sigh. "I got good news and bad news." Fukure was a little worried. "Good news; the eye itself is fine. But… bad news… it looks like you're not going to be able to see anymore." Dom shook his head in regret as Fukure glared hard.
+"Yeah, but like in a cool, 'your rune was something else' kinda way, your rune is burnt out!" Dom sighed, leaning over, pulling out the first aid kit he kept in his pocket, bandaging up the blood and forcing the left eye open. He gave a very tragic sigh. "I got good news and bad news." Fukure was a little worried. "Good news; the eye itself is fine. But... bad news... it looks like you're not going to be able to see anymore." Dom shook his head in regret as Fukure glared hard.
 
 "I already couldn't see!" Fukure was mad as Dom chuckled.
 
@@ -86,7 +86,7 @@ Dom and Fukure stood outside the city in a remote grassland, this was nothing li
 
 "I was only trying to hurt you a little! For payback for earlier!" Fukure tried explaining as Dom gave a very pained chuckle, trying to stand.
 
-"I think you broke three ribs," Dom stated, grabbing Fukure's shoulder to hoist himself up. "I'm just happy I was right." Fukure helped hold Dom up as Dom laughed before making a terribly pained face and holding his chest. "Don't get used to this power though… I think you were only this strong 'cause you could focus." Dom coughed slightly. "In a fight, it'll be chaotic, you won't be able to gather for long. Try learning a constant flow rather than bursts, maybe in legs for speed or slightly stronger punches." Dom smiled, coughing and wincing again as Fukure acknowledged that Dom was right.
+"I think you broke three ribs," Dom stated, grabbing Fukure's shoulder to hoist himself up. "I'm just happy I was right." Fukure helped hold Dom up as Dom laughed before making a terribly pained face and holding his chest. "Don't get used to this power though... I think you were only this strong 'cause you could focus." Dom coughed slightly. "In a fight, it'll be chaotic, you won't be able to gather for long. Try learning a constant flow rather than bursts, maybe in legs for speed or *slightly* stronger punches." Dom smiled, coughing and wincing again as Fukure acknowledged that Dom was right.
 
 "You seem to have really put thought into this." Fukure thought out loud. "You are very proud it worked." Dom smiled.
 
@@ -102,11 +102,11 @@ Dom and Fukure stood outside the city in a remote grassland, this was nothing li
 
 "It was one of Ela's favorites," he replied as Dom just accepted that answer. They walked in an understanding silence as Fukure took Dom to the hospital.
 
-The doctor left Dom and Fukure alone in the hospital room as Dom was hooked up to multiple IVs. He had correctly assessed his injuries in the field with just three broken ribs. The IVs were not for typical patients as the accelerated healing caused by the Doctor's rune created multiple vitamin and liquid deficiencies. The ability was similar to if the human body was being sped up. Fukure sat, still staring out the window. Dom could sense that a part of him was still damaged.
+The doctor left Dom and Fukure alone in the hospital room as Dom was hooked up to multiple IVs. He had correctly assessed his injuries in the field with just three broken ribs. The IVs were not for typical patients as the accelerated healing caused by the Doctor's rune created multiple vitamin and liquid deficiencies. The rune was similar to if the human body was being sped up. Fukure sat, still staring out the window. Dom could sense that a part of him was still damaged.
 
-"So… How'd it feel killing those guys?" Dom asked bluntly as Fukure lifted his head, turning to face Dom.
+"So... How'd it feel killing those guys?" Dom asked bluntly as Fukure lifted his head, turning to face Dom.
 
-"Not like anything. They were after Ela… and the way they were talking…" Fukure thought to himself, obviously disturbed by his thoughts. "It wouldn't be good for her if they lived." Fukure looked back out the window as he thought the conversation was over. Dom spoke up after a moment.
+"Not like anything. They were after Ela... and the way they were talking..." Fukure thought to himself, obviously disturbed by his thoughts. "It wouldn't be good for her if they lived." Fukure looked back out the window as he thought the conversation was over. Dom spoke up after a moment.
 
 "Killing your enemy will never make the world a better place," Dom said, passing on wisdom bluntly. Fukure didn't look back, just shrugging as if brushing Dom off. "I know, it's idealism and some enemies don't want to change and sometimes you're going to have to kill someone." Dom accepted the reality of the world peacefully but still, he clung to one belief. "But everyone can change and the world will never be a better place because of death." Fukure finally turned back to face Dom.
 
@@ -122,9 +122,9 @@ The doctor left Dom and Fukure alone in the hospital room as Dom was hooked up t
 
 "Fukure is back to normal and Dom's injuries will be healed before tonight," Scarlet informed Ela, who seemed to regain a little color. She was worried about Fukure and this news settled her worry, but she knew his tendency to put on a front so she didn't relax entirely. Scarlet approached Shie from behind, placing her hands on her hips as she placed her chin on Shie's shoulder. "Anything?" Scarlet asked directly into her ear as Shie just pushed her away slightly.
 
-"Iris and Spectre said the boy alive." Shie tapped her lips. "It seems they are trying to capture Fukure." Hearing this made Ela's color drain again.
+"Iris and Spectre said *the boy alive*." Shie tapped her lips. "It seems they are trying to capture Fukure." Hearing this made Ela's color drain again.
 
-"Why… why would they want him?" Ela asked, getting up to approach the two women. They both stared at the photos, thinking.
+"Why... why would they want him?" Ela asked, getting up to approach the two women. They both stared at the photos, thinking.
 
 "Rune?" Scarlet asked as Shie shook her head.
 
@@ -134,11 +134,11 @@ The doctor left Dom and Fukure alone in the hospital room as Dom was hooked up t
 
 "Say again what happened with Iris and Spectre," Shie commanded as Dom smiled through the phone.
 
-"I love it when a woman takes charge," he teased. "Someone called them and was pretty mad, asking what they were doing. He seemed very upset. Demanded they return to headquarters," Dom explained as Shie thought again. "Hey, so while I have you, can you—" Dom was cut off by Shie hanging up.
+"I love it when a woman takes charge," he teased. "Someone called them and was pretty mad, asking what they were doing. He seemed very upset. Demanded they return to headquarters," Dom explained as Shie thought again. "Hey, so while I have you, can you---" Dom was cut off by Shie hanging up.
 
 "So, they had a secondary objective that the handlers didn't know," Scarlet said, she kept staring at the photos of the girl and the beanie girl. The only clear head-on photos. "Hmm," Scarlet said as Ela got on her tiptoes to see the photo, her face inches from the photo.
 
-"Hmm… She looks sad," Ela said, as Shie squinted at her. Both women looked at the photo as well.
+"Hmm... She looks sad," Ela said, as Shie squinted at her. Both women looked at the photo as well.
 
 "Why do you say that?" Scarlet leaned in, looking at the face thinking that the girl just looked tired with her dark bags under her eyes. Ela just shrugged.
 
@@ -162,7 +162,7 @@ The doctor left Dom and Fukure alone in the hospital room as Dom was hooked up t
 
 "Ela, how did you figure this out?" Shie asked, debating whether to reward Ela for a good investigation.
 
-"Oh, that's what I would do!" Ela said proudly, putting both hands on her hips. Lisy got up, walking to the whiteboard.
+"Oh, that\'s what I would do!" Ela said proudly, putting both hands on her hips. Lisy got up, walking to the whiteboard.
 
 "Moon didn't want to interrupt ya with a stupid idea, but I got no issue. Let's bait them," Lisy stated. "If we know Fukure is the goal, then we hold the cards." Lisy had just the right amount of heartlessness to propose a plan like this as Ela was shocked.
 
@@ -172,7 +172,7 @@ The doctor left Dom and Fukure alone in the hospital room as Dom was hooked up t
 
 Dom entered the room an hour later with Fukure in tow, in Dom's hand was a manila folder. The contents hidden were hidden from the team as he tossed it on the table.
 
-"This is a report of a Chosen discovered in the street with a doomsday-class rune who'd need to be incapacitated upon arrival. Bindings are not recommended but instead an ability to completely render the Chosen unconscious," Dom explained as Shie and Scarlet recognized the type of file.
+"This is a report of a Chosen discovered in the street with a doomsday-class rune who'd need to be incapacitated upon arrival. Bindings are not recommended but instead a rune to completely render the Chosen unconscious," Dom explained as Shie and Scarlet recognized the type of file.
 
 "Did this just come in?" Moon asked as Shie shook her head.
 
@@ -190,7 +190,7 @@ Dom sat in his office, the next couple of days were slow as Dom spent most of th
 
 "He's probably at the meeting," Moon stated as Ela looked a little surprised. "Apparently the file came back but somethin's wrong." Ela was a little concerned but before she could ask, Moon jumped to another topic.
 
-"It's him, isn't it?" Moon asked, genuine care in her voice as Ela just nodded. "You know, I can't really read him like you but… I know you." Moon broke eye contact, blushing a little. "I don't know what's goin' on with him but… I can tell it's botherin' you so… if you want to talk, I'm always here." Moon finally looked back in her friend's eye smiling as Ela smiled back.
+"It's him, isn't it?" Moon asked, genuine care in her voice as Ela just nodded. "You know, I can't really read him like you but... I know you." Moon broke eye contact, blushing a little. "I don't know what's goin' on with him but... I can tell it's botherin' you so... if you want to talk, I'm always here." Moon finally looked back in her friend\'s eye smiling as Ela smiled back.
 
 "Thanks Moon. After this mission." Ela gave a bigger smile, closing her eyes and, with a little bounce, promised. "After this mission, I'll tell you everything." Moon smiled.
 
